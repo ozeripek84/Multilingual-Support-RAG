@@ -1,6 +1,6 @@
 import yaml
 
-from supportbot import config, kb
+from supportbot import config, kb, models
 
 
 def test_every_section_keeps_title_and_address():
@@ -17,3 +17,10 @@ def test_dev_questions_in_six_languages_find_their_english_article():
     found = sum(a in {h.chunk.article for h in kb.knowledge_base().search(q)} for q, a in asked)
     assert len(asked) == 108
     assert found >= 84  # measured: 88; a lower number means search got worse
+
+
+def test_a_vector_does_not_depend_on_the_other_texts():
+    texts = ["How do I return a lamp?", "Kargo", "Скільки коштує доставка до Німеччини? " * 5]
+    together = models.embedder().encode(texts, "query")
+    alone = [models.embedder().encode([t], "query")[0] for t in texts]
+    assert (together == alone).all()

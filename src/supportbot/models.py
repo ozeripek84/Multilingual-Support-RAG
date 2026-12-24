@@ -51,22 +51,27 @@ class Embedder:
         tokenizer, model = fetch(EMBEDDER)
         self.tokenizer = Tokenizer.from_file(tokenizer)
         self.tokenizer.enable_truncation(512)
-        self.tokenizer.enable_padding(pad_id=1, pad_token="<pad>")
         self.session = _session(model)
         self.inputs = {i.name for i in self.session.get_inputs()}
 
     def encode(self, texts: list[str], kind: str) -> np.ndarray:
-        """Unit vectors. E5 was trained with the prefixes "query: " and "passage: "."""
+        """Unit vectors. E5 was trained with the prefixes "query: " and "passage: ".
+
+        One text at a time on purpose: the int8 model scales its numbers per batch, so in a batch
+        the vector of a text would depend on its neighbours.
+        """
         vectors = []
-        for start in range(0, len(texts), 16):
-            batch = self.tokenizer.encode_batch([f"{kind}: {t}" for t in texts[start : start + 16]])
-            ids = np.array([e.ids for e in batch], dtype=np.int64)
-            mask = np.array([e.attention_mask for e in batch], dtype=np.int64)
-            feed = {"input_ids": ids, "attention_mask": mask, "token_type_ids": np.zeros_like(ids)}
+        for text in texts:
+            ids = np.array([self.tokenizer.encode(f"{kind}: {text}").ids], dtype=np.int64)
+            feed = {
+                "input_ids": ids,
+                "attention_mask": np.ones_like(ids),
+                "token_type_ids": np.zeros_like(ids),
+            }
             hidden = self.session.run(None, {k: v for k, v in feed.items() if k in self.inputs})[0]
-            pooled = (hidden * mask[..., None]).sum(1) / mask.sum(1, keepdims=True)
-            vectors.append(pooled / np.linalg.norm(pooled, axis=1, keepdims=True))
-        return np.concatenate(vectors).astype(np.float32)
+            mean = hidden[0].mean(0)
+            vectors.append(mean / np.linalg.norm(mean))
+        return np.array(vectors, dtype=np.float32)
 
 
 class Translator:
