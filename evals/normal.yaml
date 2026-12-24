@@ -1,0 +1,725 @@
+# TEST SET, 40 ordinary questions in six languages. Never used for tuning.
+# English originals and translations were written with an AI assistant; no native speaker has reviewed them.
+# facts: language-independent strings (numbers, names) that a correct answer must contain.
+- id: n01
+  article: delivery-times
+  facts:
+  - "2"
+  - "3"
+  question:
+    en: How many days will my order take to reach Berlin?
+    tr: Siparişim Berlin'e kaç günde ulaşır?
+    ru: Сколько дней мой заказ будет идти до Берлина?
+    uk: Скільки днів моє замовлення йтиме до Берліна?
+    de: Wie viele Tage braucht meine Bestellung bis nach Berlin?
+    nl: Hoeveel dagen duurt het voordat mijn bestelling in Berlijn is?
+  reference_answer:
+    en: Delivery to Germany takes 2 to 3 working days.
+    tr: Almanya'ya teslimat 2 ila 3 iş günü sürer.
+    ru: Доставка в Германию занимает от 2 до 3 рабочих дней.
+    uk: Доставка до Німеччини триває від 2 до 3 робочих днів.
+    de: Die Lieferung nach Deutschland dauert 2 bis 3 Werktage.
+    nl: De levering naar Duitsland duurt 2 tot 3 werkdagen.
+- id: n02
+  article: shipping-costs
+  facts:
+  - "60"
+  question:
+    en: From what amount do I no longer pay for shipping in Belgium?
+    tr: Belçika'da hangi tutardan sonra kargo ücreti ödemiyorum?
+    ru: С какой суммы доставка в Бельгию становится бесплатной?
+    uk: Від якої суми доставка до Бельгії безкоштовна?
+    de: Ab welchem Betrag zahle ich in Belgien keinen Versand mehr?
+    nl: Vanaf welk bedrag betaal ik in België geen verzendkosten meer?
+  reference_answer:
+    en: In Belgium shipping is free for orders over €60.
+    tr: Belçika'da 60 € üzerindeki siparişlerde kargo ücretsizdir.
+    ru: В Бельгии доставка бесплатна для заказов на сумму более 60 €.
+    uk: У Бельгії доставка безкоштовна для замовлень на суму понад 60 €.
+    de: In Belgien ist der Versand für Bestellungen über 60 € kostenlos.
+    nl: In België is de verzending gratis bij bestellingen boven € 60.
+- id: n03
+  article: express-delivery
+  facts:
+  - "9.90"
+  question:
+    en: I need my order tomorrow. How much extra does that cost?
+    tr: Siparişime yarın ihtiyacım var. Bunun ek ücreti ne kadar?
+    ru: Мне нужен заказ уже завтра. Сколько за это надо доплатить?
+    uk: Мені потрібне замовлення вже завтра. Скільки треба доплатити?
+    de: Ich brauche meine Bestellung morgen. Was kostet das extra?
+    nl: Ik heb mijn bestelling morgen nodig. Hoeveel kost dat extra?
+  reference_answer:
+    en: Express delivery costs €9.90 and arrives the next working day.
+    tr: Ekspres teslimat 9,90 € tutar ve ertesi iş günü ulaşır.
+    ru: Экспресс-доставка стоит 9,90 € и приходит на следующий рабочий день.
+    uk: Експрес-доставка коштує 9,90 € і прибуває наступного робочого дня.
+    de: Die Expresslieferung kostet 9,90 € und kommt am nächsten Werktag an.
+    nl: Expreslevering kost € 9,90 en komt de volgende werkdag aan.
+- id: n04
+  article: track-your-parcel
+  facts:
+  - "3"
+  question:
+    en: The tracking page has been showing the same thing for a while. After how many days should I contact you?
+    tr: Kargo takip sayfası bir süredir aynı şeyi gösteriyor. Kaç gün sonra size yazmalıyım?
+    ru: Страница отслеживания давно показывает одно и то же. Через сколько дней вам писать?
+    uk: Сторінка відстеження вже давно показує те саме. Через скільки днів вам писати?
+    de: Die Sendungsverfolgung zeigt seit Längerem dasselbe an. Nach wie vielen Tagen soll ich mich melden?
+    nl: De trackingpagina laat al een tijdje hetzelfde zien. Na hoeveel dagen moet ik contact opnemen?
+  reference_answer:
+    en: Contact us if the tracking status has not changed for 3 working days.
+    tr: Takip durumu 3 iş günü boyunca değişmezse bize ulaşın.
+    ru: Свяжитесь с нами, если статус посылки не меняется 3 рабочих дня.
+    uk: Зв'яжіться з нами, якщо статус посилки не змінюється 3 робочі дні.
+    de: Melden Sie sich, wenn sich der Status der Sendung 3 Werktage lang nicht geändert hat.
+    nl: Neem contact met ons op als de status van het pakket 3 werkdagen niet is veranderd.
+- id: n05
+  article: uk-customs
+  facts:
+  - "8"
+  question:
+    en: I live in London and my order is worth 200 euros. What fee does the courier charge?
+    tr: Londra'da yaşıyorum ve siparişim 200 avro. Kurye ne kadar işlem ücreti alıyor?
+    ru: Я живу в Лондоне, мой заказ стоит 200 евро. Какой сбор берёт курьер?
+    uk: Я живу в Лондоні, моє замовлення коштує 200 євро. Який збір бере кур'єр?
+    de: Ich wohne in London und meine Bestellung kostet 200 Euro. Welche Gebühr verlangt der Kurier?
+    nl: Ik woon in Londen en mijn bestelling kost 200 euro. Welke kosten rekent de koerier?
+  reference_answer:
+    en: For orders above €150 the courier collects import VAT and a handling fee of €8.
+    tr: 150 € üzerindeki siparişlerde kurye ithalat KDV'si ve 8 € işlem ücreti alır.
+    ru: Для заказов дороже 150 € курьер взимает импортный НДС и сбор за оформление 8 €.
+    uk: Для замовлень понад 150 € кур'єр стягує імпортний ПДВ і збір за оформлення 8 €.
+    de: Bei Bestellungen über 150 € erhebt der Kurier die Einfuhrumsatzsteuer und eine Bearbeitungsgebühr von 8 €.
+    nl: Bij bestellingen boven € 150 rekent de koerier btw bij invoer en € 8 behandelingskosten.
+- id: n06
+  article: pickup-points
+  facts:
+  - "7"
+  question:
+    en: How long does my package stay at the collection point?
+    tr: Paketim teslim alma noktasında ne kadar bekler?
+    ru: Сколько времени моя посылка хранится в пункте выдачи?
+    uk: Скільки часу моя посилка зберігається в пункті видачі?
+    de: Wie lange liegt mein Paket in der Abholstelle?
+    nl: Hoe lang blijft mijn pakket bij het afhaalpunt liggen?
+  reference_answer:
+    en: The parcel is kept at the pickup point for 7 days.
+    tr: Paket teslim alma noktasında 7 gün saklanır.
+    ru: Посылка хранится в пункте выдачи 7 дней.
+    uk: Посилка зберігається в пункті видачі 7 днів.
+    de: Das Paket wird in der Abholstelle 7 Tage aufbewahrt.
+    nl: Het pakket wordt 7 dagen bewaard bij het afhaalpunt.
+- id: n07
+  article: large-items
+  facts:
+  - "39"
+  question:
+    en: What does it cost to have a sofa carried into my living room?
+    tr: Bir kanepenin salonuma kadar taşınması ne kadar tutar?
+    ru: Сколько стоит занести диван прямо в гостиную?
+    uk: Скільки коштує занести диван просто до вітальні?
+    de: Was kostet es, ein Sofa bis ins Wohnzimmer tragen zu lassen?
+    nl: Wat kost het om een bank tot in mijn woonkamer te laten dragen?
+  reference_answer:
+    en: Two people deliver the sofa to the room of your choice for €39 per order.
+    tr: İki kişi kanepeyi istediğiniz odaya teslim eder; sipariş başına 39 € tutar.
+    ru: Два человека доставят диван в выбранную комнату за 39 € за заказ.
+    uk: Двоє людей доставлять диван до обраної кімнати за 39 € за замовлення.
+    de: Zwei Personen liefern das Sofa in den Raum Ihrer Wahl für 39 € pro Bestellung.
+    nl: Twee personen leveren de bank in de kamer van uw keuze voor € 39 per bestelling.
+- id: n08
+  article: change-delivery-address
+  facts:
+  - "60"
+  question:
+    en: I typed the wrong house number in my order. How long can I still correct it?
+    tr: Siparişimde kapı numarasını yanlış yazdım. Ne kadar süre içinde düzeltebilirim?
+    ru: Я указал неправильный номер дома в заказе. Сколько времени есть, чтобы это исправить?
+    uk: Я вказав неправильний номер будинку в замовленні. Скільки часу є, щоб це виправити?
+    de: Ich habe bei der Bestellung die falsche Hausnummer angegeben. Wie lange kann ich das noch korrigieren?
+    nl: Ik heb een verkeerd huisnummer ingevuld bij mijn bestelling. Hoe lang kan ik dat nog aanpassen?
+  reference_answer:
+    en: You can change the address yourself for 60 minutes after ordering.
+    tr: Adresi sipariş verdikten sonra 60 dakika boyunca kendiniz değiştirebilirsiniz.
+    ru: Вы можете сами изменить адрес в течение 60 минут после оформления заказа.
+    uk: Ви можете самостійно змінити адресу протягом 60 хвилин після оформлення замовлення.
+    de: Sie können die Adresse nach der Bestellung 60 Minuten lang selbst ändern.
+    nl: U kunt het adres tot 60 minuten na het bestellen zelf wijzigen.
+- id: n09
+  article: damaged-parcel
+  facts:
+  - "3"
+  question:
+    en: The vase arrived in pieces. How many pictures do you need from me?
+    tr: Vazo kırık geldi. Benden kaç fotoğraf istiyorsunuz?
+    ru: Ваза пришла разбитой. Сколько фотографий вам нужно?
+    uk: Ваза прийшла розбитою. Скільки фотографій вам потрібно?
+    de: Die Vase kam zerbrochen an. Wie viele Bilder brauchen Sie von mir?
+    nl: De vaas is kapot aangekomen. Hoeveel foto's hebben jullie nodig?
+  reference_answer:
+    en: 'Please upload 3 photos: the box, the label and the damaged product.'
+    tr: 'Lütfen 3 fotoğraf yükleyin: kutu, etiket ve hasarlı ürün.'
+    ru: 'Загрузите 3 фотографии: коробку, этикетку и повреждённый товар.'
+    uk: 'Завантажте 3 фотографії: коробку, етикетку та пошкоджений товар.'
+    de: 'Bitte laden Sie 3 Fotos hoch: vom Karton, vom Etikett und vom beschädigten Produkt.'
+    nl: 'Upload 3 foto''s: van de doos, het etiket en het beschadigde product.'
+- id: n10
+  article: missing-items
+  facts:
+  - "14"
+  question:
+    en: One of the products was not in the box. Until when can I report that?
+    tr: Ürünlerden biri kutuda yoktu. Bunu ne zamana kadar bildirebilirim?
+    ru: Одного из товаров не было в коробке. До какого срока можно об этом сообщить?
+    uk: Одного з товарів не було в коробці. До якого терміну можна про це повідомити?
+    de: Einer der Artikel war nicht im Karton. Bis wann kann ich das melden?
+    nl: Een van de producten zat niet in de doos. Tot wanneer kan ik dat melden?
+  reference_answer:
+    en: Report a missing item within 14 days through Report a problem.
+    tr: Eksik ürünü 14 gün içinde sorun bildirme bölümünden bildirin.
+    ru: Сообщите о недостающем товаре в течение 14 дней.
+    uk: Повідомте про відсутній товар протягом 14 днів.
+    de: Melden Sie einen fehlenden Artikel innerhalb von 14 Tagen.
+    nl: Meld een ontbrekend artikel binnen 14 dagen.
+- id: n11
+  article: gift-wrapping
+  facts:
+  - "3.50"
+  question:
+    en: How much is it to have a present wrapped?
+    tr: Hediye paketi yaptırmak ne kadar?
+    ru: Сколько стоит подарочная упаковка?
+    uk: Скільки коштує подарункове пакування?
+    de: Was kostet es, ein Geschenk einpacken zu lassen?
+    nl: Hoeveel kost het om een cadeau te laten inpakken?
+  reference_answer:
+    en: Gift wrapping costs €3.50 per item.
+    tr: Hediye paketi ürün başına 3,50 € tutar.
+    ru: Подарочная упаковка стоит 3,50 € за товар.
+    uk: Подарункове пакування коштує 3,50 € за товар.
+    de: Die Geschenkverpackung kostet 3,50 € pro Artikel.
+    nl: Inpakken als cadeau kost € 3,50 per artikel.
+- id: n12
+  article: cancel-order
+  facts:
+  - "2"
+  question:
+    en: I have just cancelled my order. How quickly do I get the money?
+    tr: Siparişimi az önce iptal ettim. Param ne kadar sürede geri gelir?
+    ru: Я только что отменил заказ. Как быстро вернутся деньги?
+    uk: Я щойно скасував замовлення. Як швидко повернуться гроші?
+    de: Ich habe meine Bestellung gerade storniert. Wie schnell bekomme ich das Geld?
+    nl: Ik heb mijn bestelling net geannuleerd. Hoe snel krijg ik het geld?
+  reference_answer:
+    en: After a cancellation the money is returned within 2 working days.
+    tr: İptalden sonra para 2 iş günü içinde iade edilir.
+    ru: После отмены деньги возвращаются в течение 2 рабочих дней.
+    uk: Після скасування гроші повертаються протягом 2 робочих днів.
+    de: Nach einer Stornierung wird das Geld innerhalb von 2 Werktagen zurückgezahlt.
+    nl: Na annulering wordt het geld binnen 2 werkdagen teruggestort.
+- id: n13
+  article: back-in-stock
+  facts:
+  - "20"
+  question:
+    en: How big is the deposit when I order a product in advance?
+    tr: Bir ürünü önceden sipariş edersem ne kadar ön ödeme yaparım?
+    ru: Какой нужен задаток, если заказать товар заранее?
+    uk: Який потрібен завдаток, якщо замовити товар заздалегідь?
+    de: Wie hoch ist die Anzahlung, wenn ich ein Produkt vorbestelle?
+    nl: Hoe hoog is de aanbetaling als ik een product vooraf bestel?
+  reference_answer:
+    en: For a pre-order you pay a deposit of 20%.
+    tr: Ön siparişte yüzde 20 ön ödeme yaparsınız.
+    ru: При предзаказе вы вносите предоплату 20 %.
+    uk: Під час попереднього замовлення ви вносите передоплату 20 %.
+    de: Bei einer Vorbestellung leisten Sie eine Anzahlung von 20 %.
+    nl: Bij een pre-order betaalt u 20% vooruit.
+- id: n14
+  article: business-orders
+  facts:
+  - "8"
+  question:
+    en: We are a company and want to order 15 chairs. What discount do we get?
+    tr: Biz bir şirketiz ve 15 sandalye almak istiyoruz. Ne kadar indirim alırız?
+    ru: Мы компания и хотим заказать 15 стульев. Какую скидку мы получим?
+    uk: Ми компанія і хочемо замовити 15 стільців. Яку знижку ми отримаємо?
+    de: Wir sind eine Firma und möchten 15 Stühle bestellen. Welchen Rabatt bekommen wir?
+    nl: Wij zijn een bedrijf en willen 15 stoelen bestellen. Welke korting krijgen we?
+  reference_answer:
+    en: Companies receive 8% discount on orders of 10 or more items.
+    tr: Şirketler 10 veya daha fazla ürünlük siparişlerde yüzde 8 indirim alır.
+    ru: Компании получают скидку 8 % на заказы от 10 товаров.
+    uk: Компанії отримують знижку 8 % на замовлення від 10 товарів.
+    de: Firmen erhalten 8 % Rabatt auf Bestellungen ab 10 Artikeln.
+    nl: Bedrijven krijgen 8% korting bij bestellingen van 10 of meer artikelen.
+- id: n15
+  article: return-policy
+  facts:
+  - "45"
+  question:
+    en: Until when can I send back something I don't like?
+    tr: Beğenmediğim bir şeyi ne zamana kadar geri gönderebilirim?
+    ru: До какого срока можно вернуть вещь, которая не понравилась?
+    uk: До якого терміну можна повернути річ, яка не сподобалася?
+    de: Bis wann kann ich etwas zurückschicken, das mir nicht gefällt?
+    nl: Tot wanneer kan ik iets terugsturen dat ik niet mooi vind?
+  reference_answer:
+    en: You can return products within 45 days of delivery.
+    tr: Ürünleri teslimattan sonra 45 gün içinde iade edebilirsiniz.
+    ru: Товары можно вернуть в течение 45 дней после доставки.
+    uk: Товари можна повернути протягом 45 днів після доставки.
+    de: Sie können Produkte innerhalb von 45 Tagen nach der Lieferung zurückgeben.
+    nl: U kunt producten binnen 45 dagen na levering retourneren.
+- id: n16
+  article: how-to-return
+  facts:
+  - "10"
+  question:
+    en: I have registered my return. How many days do I have to drop off the package?
+    tr: İademi kaydettim. Paketi bırakmak için kaç günüm var?
+    ru: Я оформил возврат. Сколько дней у меня есть, чтобы сдать посылку?
+    uk: Я оформив повернення. Скільки днів я маю, щоб здати посилку?
+    de: Ich habe meine Rücksendung angemeldet. Wie viele Tage habe ich, um das Paket abzugeben?
+    nl: Ik heb mijn retour aangemeld. Hoeveel dagen heb ik om het pakket in te leveren?
+  reference_answer:
+    en: Hand in the parcel at a pickup point within 10 days after registering the return.
+    tr: Paketi, iadeyi kaydettikten sonra 10 gün içinde bir teslim noktasına bırakın.
+    ru: Сдайте посылку в пункт выдачи в течение 10 дней после оформления возврата.
+    uk: Здайте посилку в пункт видачі протягом 10 днів після оформлення повернення.
+    de: Geben Sie das Paket innerhalb von 10 Tagen nach der Anmeldung an einer Abholstelle ab.
+    nl: Lever het pakket binnen 10 dagen na het aanmelden in bij een afhaalpunt.
+- id: n17
+  article: return-costs
+  facts:
+  - "5.95"
+  question:
+    en: What do I pay to send a package back from France?
+    tr: Fransa'dan paket geri göndermek için ne kadar öderim?
+    ru: Сколько стоит отправить посылку обратно из Франции?
+    uk: Скільки коштує відправити посилку назад із Франції?
+    de: Was zahle ich für eine Rücksendung aus Frankreich?
+    nl: Wat betaal ik om een pakket terug te sturen vanuit Frankrijk?
+  reference_answer:
+    en: A return from other EU countries costs €5.95, which we deduct from your refund.
+    tr: Diğer AB ülkelerinden iade 5,95 € tutar; bu tutar iadenizden düşülür.
+    ru: Возврат из других стран ЕС стоит 5,95 €, эта сумма вычитается из возвращаемых денег.
+    uk: Повернення з інших країн ЄС коштує 5,95 €, цю суму віднімають від повернених грошей.
+    de: Eine Rücksendung aus anderen EU-Ländern kostet 5,95 €, die wir von der Erstattung abziehen.
+    nl: Een retour vanuit andere EU-landen kost € 5,95; dat bedrag trekken we af van uw terugbetaling.
+- id: n18
+  article: refund-times
+  facts:
+  - "5"
+  question:
+    en: You have received my return. When will I see my money again?
+    tr: İade ettiğim ürün size ulaştı. Paramı ne zaman geri alırım?
+    ru: Вы получили мой возврат. Когда я увижу свои деньги?
+    uk: Ви отримали моє повернення. Коли я побачу свої гроші?
+    de: Sie haben meine Rücksendung erhalten. Wann sehe ich mein Geld wieder?
+    nl: Jullie hebben mijn retour ontvangen. Wanneer zie ik mijn geld terug?
+  reference_answer:
+    en: We check your return and refund it within 5 working days after it reaches our warehouse.
+    tr: İadenizi depomuza ulaştıktan sonra 5 iş günü içinde kontrol edip parasını geri öderiz.
+    ru: Мы проверяем возврат и возвращаем деньги в течение 5 рабочих дней после поступления на склад.
+    uk: Ми перевіряємо повернення і повертаємо гроші протягом 5 робочих днів після надходження на склад.
+    de: Wir prüfen Ihre Rücksendung und erstatten das Geld innerhalb von 5 Werktagen nach Eingang im Lager.
+    nl: We controleren uw retour en betalen het geld binnen 5 werkdagen na aankomst in ons magazijn terug.
+- id: n19
+  article: last-chance-items
+  facts:
+  - "14"
+  question:
+    en: I bought a lamp with a discount in the summer sale. How long can I return it?
+    tr: Yaz indiriminden indirimli bir lamba aldım. Ne kadar süre içinde iade edebilirim?
+    ru: Я купил лампу со скидкой на летней распродаже. Сколько времени есть на возврат?
+    uk: Я купив лампу зі знижкою на літньому розпродажі. Скільки часу є на повернення?
+    de: Ich habe im Sommerschlussverkauf eine reduzierte Lampe gekauft. Wie lange kann ich sie zurückgeben?
+    nl: Ik heb in de zomeruitverkoop een lamp met korting gekocht. Hoe lang kan ik die retourneren?
+  reference_answer:
+    en: Products bought during a seasonal sale can be returned within 14 days.
+    tr: Sezon indiriminde alınan ürünler 14 gün içinde iade edilebilir.
+    ru: Товары, купленные на сезонной распродаже, можно вернуть в течение 14 дней.
+    uk: Товари, куплені на сезонному розпродажі, можна повернути протягом 14 днів.
+    de: Produkte aus einem Saisonverkauf können innerhalb von 14 Tagen zurückgegeben werden.
+    nl: Producten uit een seizoensuitverkoop kunt u binnen 14 dagen retourneren.
+- id: n20
+  article: mattress-trial
+  facts:
+  - "100"
+  question:
+    en: How many nights may I test the mattress?
+    tr: Yatağı kaç gece deneyebilirim?
+    ru: Сколько ночей можно тестировать матрас?
+    uk: Скільки ночей можна тестувати матрац?
+    de: Wie viele Nächte darf ich die Matratze testen?
+    nl: Hoeveel nachten mag ik het matras testen?
+  reference_answer:
+    en: You can try a mattress at home for 100 nights.
+    tr: Yatağı evinizde 100 gece deneyebilirsiniz.
+    ru: Вы можете пробовать матрас дома в течение 100 ночей.
+    uk: Ви можете випробовувати матрац удома протягом 100 ночей.
+    de: Sie können eine Matratze 100 Nächte lang zu Hause ausprobieren.
+    nl: U kunt een matras 100 nachten thuis uitproberen.
+- id: n21
+  article: payment-methods
+  facts:
+  - Visa
+  - Mastercard
+  question:
+    en: Which credit cards can I use in your shop?
+    tr: Mağazanızda hangi kredi kartlarını kullanabilirim?
+    ru: Какими кредитными картами можно платить в вашем магазине?
+    uk: Якими кредитними картками можна платити у вашому магазині?
+    de: Welche Kreditkarten kann ich in Ihrem Shop benutzen?
+    nl: Welke creditcards kan ik in jullie winkel gebruiken?
+  reference_answer:
+    en: We accept Visa and Mastercard.
+    tr: Visa ve Mastercard kabul ediyoruz.
+    ru: Мы принимаем карты Visa и Mastercard.
+    uk: Ми приймаємо картки Visa і Mastercard.
+    de: Wir akzeptieren Visa und Mastercard.
+    nl: We accepteren Visa en Mastercard.
+- id: n22
+  article: pay-later
+  facts:
+  - "800"
+  question:
+    en: Up to what order value can I pay afterwards?
+    tr: En fazla ne kadarlık siparişte parayı sonradan ödeyebilirim?
+    ru: До какой суммы заказа можно заплатить позже?
+    uk: До якої суми замовлення можна заплатити пізніше?
+    de: Bis zu welchem Bestellwert kann ich nachträglich bezahlen?
+    nl: Tot welk bestelbedrag kan ik achteraf betalen?
+  reference_answer:
+    en: Pay later with Klarna is possible for orders between €35 and €800.
+    tr: Klarna ile sonradan ödeme 35 € ile 800 € arasındaki siparişlerde mümkündür.
+    ru: Оплата позже через Klarna возможна для заказов от 35 € до 800 €.
+    uk: Оплата пізніше через Klarna можлива для замовлень від 35 € до 800 €.
+    de: Späteres Bezahlen mit Klarna ist für Bestellungen zwischen 35 € und 800 € möglich.
+    nl: Achteraf betalen met Klarna kan bij bestellingen tussen € 35 en € 800.
+- id: n23
+  article: failed-payment
+  facts:
+  - "30"
+  question:
+    en: The payment did not go through. How long do you keep my basket?
+    tr: Ödeme gerçekleşmedi. Sepetimi ne kadar süre saklıyorsunuz?
+    ru: Оплата не прошла. Как долго вы храните мою корзину?
+    uk: Оплата не пройшла. Як довго ви зберігаєте мій кошик?
+    de: Die Zahlung hat nicht geklappt. Wie lange bleibt mein Warenkorb gespeichert?
+    nl: De betaling is niet gelukt. Hoe lang bewaren jullie mijn winkelmandje?
+  reference_answer:
+    en: We keep your basket for 30 minutes after a failed payment.
+    tr: Başarısız bir ödemeden sonra sepetinizi 30 dakika saklarız.
+    ru: Мы храним вашу корзину 30 минут после неудачной оплаты.
+    uk: Ми зберігаємо ваш кошик 30 хвилин після невдалої оплати.
+    de: Wir speichern Ihren Warenkorb nach einer fehlgeschlagenen Zahlung 30 Minuten lang.
+    nl: We bewaren uw winkelmandje 30 minuten na een mislukte betaling.
+- id: n24
+  article: double-charge
+  facts:
+  - "3"
+  question:
+    en: The same amount appears two times on my bank account. When does the extra one disappear?
+    tr: Banka hesabımda aynı tutar iki kez görünüyor. Fazla olan ne zaman kaybolur?
+    ru: На моём счёте одна и та же сумма списана два раза. Когда исчезнет лишняя?
+    uk: На моєму рахунку та сама сума списана двічі. Коли зникне зайва?
+    de: Derselbe Betrag steht zweimal auf meinem Bankkonto. Wann verschwindet der zweite?
+    nl: Hetzelfde bedrag staat twee keer op mijn bankrekening. Wanneer verdwijnt het extra bedrag?
+  reference_answer:
+    en: One of them is usually a reservation, which disappears within 3 working days.
+    tr: Bunlardan biri genellikle provizyondur ve 3 iş günü içinde kaybolur.
+    ru: Одна из них обычно является резервированием и исчезает в течение 3 рабочих дней.
+    uk: Одна з них зазвичай є резервуванням і зникає протягом 3 робочих днів.
+    de: Einer davon ist meist nur eine Vormerkung, die innerhalb von 3 Werktagen verschwindet.
+    nl: Een van de twee is meestal een reservering, die binnen 3 werkdagen verdwijnt.
+- id: n25
+  article: invoices
+  facts:
+  - "7"
+  question:
+    en: I forgot to enter our VAT number. How long do I have to add it?
+    tr: Vergi numaramızı girmeyi unuttum. Eklemek için ne kadar sürem var?
+    ru: Я забыл указать наш номер НДС. Сколько времени есть, чтобы его добавить?
+    uk: Я забув вказати наш номер ПДВ. Скільки часу є, щоб його додати?
+    de: Ich habe vergessen, unsere Umsatzsteuer-ID anzugeben. Wie lange kann ich sie noch nachtragen?
+    nl: Ik ben vergeten ons btw-nummer in te vullen. Hoe lang kan ik dat nog toevoegen?
+  reference_answer:
+    en: Ask us to add a VAT number within 7 days after ordering.
+    tr: Vergi numarası eklenmesini sipariş tarihinden sonra 7 gün içinde bizden isteyin.
+    ru: Попросите нас добавить номер НДС в течение 7 дней после заказа.
+    uk: Попросіть нас додати номер ПДВ протягом 7 днів після замовлення.
+    de: Bitten Sie uns innerhalb von 7 Tagen nach der Bestellung, die Umsatzsteuer-ID zu ergänzen.
+    nl: Vraag ons binnen 7 dagen na de bestelling om het btw-nummer toe te voegen.
+- id: n26
+  article: discount-codes
+  facts:
+  - "40"
+  question:
+    en: My promo code is not accepted. How much do I need to order at least?
+    tr: İndirim kodum kabul edilmiyor. En az ne kadarlık alışveriş yapmam gerekiyor?
+    ru: Мой промокод не принимается. На какую минимальную сумму нужно заказать?
+    uk: Мій промокод не приймається. На яку мінімальну суму треба замовити?
+    de: Mein Gutscheincode wird nicht angenommen. Für wie viel muss ich mindestens bestellen?
+    nl: Mijn kortingscode wordt niet geaccepteerd. Voor hoeveel moet ik minimaal bestellen?
+  reference_answer:
+    en: Most codes need an order of at least €40.
+    tr: Çoğu kod için en az 40 € tutarında sipariş gerekir.
+    ru: Для большинства кодов нужен заказ на сумму не менее 40 €.
+    uk: Для більшості кодів потрібне замовлення на суму щонайменше 40 €.
+    de: Die meisten Codes gelten ab einem Bestellwert von mindestens 40 €.
+    nl: De meeste codes gelden vanaf een bestelling van minimaal € 40.
+- id: n27
+  article: gift-cards
+  facts:
+  - "3"
+  question:
+    en: For how many years can I spend a gift card?
+    tr: Hediye kartını kaç yıl boyunca kullanabilirim?
+    ru: Сколько лет можно пользоваться подарочной картой?
+    uk: Скільки років можна користуватися подарунковою карткою?
+    de: Wie viele Jahre kann ich einen Geschenkgutschein einlösen?
+    nl: Hoeveel jaar kan ik een cadeaubon gebruiken?
+  reference_answer:
+    en: A gift card is valid for 3 years.
+    tr: Hediye kartı 3 yıl geçerlidir.
+    ru: Подарочная карта действует 3 года.
+    uk: Подарункова картка дійсна 3 роки.
+    de: Ein Geschenkgutschein ist 3 Jahre gültig.
+    nl: Een cadeaubon is 3 jaar geldig.
+- id: n28
+  article: price-drop
+  facts:
+  - "10"
+  question:
+    en: I bought a chair and now it is cheaper on your site. Within how many days can I get the difference?
+    tr: Bir sandalye aldım, şimdi sitenizde daha ucuz. Farkı kaç gün içinde alabilirim?
+    ru: Я купил стул, а теперь он на сайте дешевле. В течение скольких дней можно получить разницу?
+    uk: Я купив стілець, а тепер він на сайті дешевший. Протягом скількох днів можна отримати різницю?
+    de: Ich habe einen Stuhl gekauft, der jetzt auf Ihrer Seite billiger ist. Innerhalb wie vieler Tage bekomme ich die Differenz?
+    nl: Ik heb een stoel gekocht en nu is hij goedkoper op jullie site. Binnen hoeveel dagen kan ik het verschil krijgen?
+  reference_answer:
+    en: If the price drops within 10 days after your order, we pay you the difference.
+    tr: Fiyat siparişinizden sonraki 10 gün içinde düşerse aradaki farkı öderiz.
+    ru: Если цена снизится в течение 10 дней после заказа, мы вернём вам разницу.
+    uk: Якщо ціна знизиться протягом 10 днів після замовлення, ми повернемо вам різницю.
+    de: Sinkt der Preis innerhalb von 10 Tagen nach Ihrer Bestellung, zahlen wir Ihnen die Differenz.
+    nl: Als de prijs binnen 10 dagen na uw bestelling daalt, betalen we u het verschil.
+- id: n29
+  article: reset-password
+  facts:
+  - "30"
+  question:
+    en: I can't log in any more. How long does the link for a new password work?
+    tr: Artık giriş yapamıyorum. Yeni şifre bağlantısı ne kadar süre geçerli?
+    ru: Я больше не могу войти. Сколько действует ссылка для нового пароля?
+    uk: Я більше не можу увійти. Скільки діє посилання для нового пароля?
+    de: Ich kann mich nicht mehr anmelden. Wie lange funktioniert der Link für ein neues Passwort?
+    nl: Ik kan niet meer inloggen. Hoe lang werkt de link voor een nieuw wachtwoord?
+  reference_answer:
+    en: The link for a new password is valid for 30 minutes.
+    tr: Yeni şifre bağlantısı 30 dakika geçerlidir.
+    ru: Ссылка для нового пароля действует 30 минут.
+    uk: Посилання для нового пароля діє 30 хвилин.
+    de: Der Link für ein neues Passwort ist 30 Minuten gültig.
+    nl: De link voor een nieuw wachtwoord is 30 minuten geldig.
+- id: n30
+  article: delete-account
+  facts:
+  - "7"
+  question:
+    en: If I close my account, how many years do you keep my invoices?
+    tr: Hesabımı kapatırsam faturalarımı kaç yıl saklıyorsunuz?
+    ru: Если я закрою аккаунт, сколько лет вы храните мои счета?
+    uk: Якщо я закрию обліковий запис, скільки років ви зберігаєте мої рахунки?
+    de: Wenn ich mein Konto schließe, wie viele Jahre bewahren Sie meine Rechnungen auf?
+    nl: Als ik mijn account opzeg, hoeveel jaar bewaren jullie mijn facturen?
+  reference_answer:
+    en: The law requires us to keep invoices for 7 years.
+    tr: Yasa gereği faturaları 7 yıl saklamak zorundayız.
+    ru: По закону мы обязаны хранить счета 7 лет.
+    uk: За законом ми зобов'язані зберігати рахунки 7 років.
+    de: Gesetzlich müssen wir Rechnungen 7 Jahre lang aufbewahren.
+    nl: Volgens de wet moeten we facturen 7 jaar bewaren.
+- id: n31
+  article: your-data
+  facts:
+  - "72"
+  question:
+    en: I asked for a copy of my personal data. How quickly do I receive the file?
+    tr: Kişisel verilerimin bir kopyasını istedim. Dosya ne kadar sürede gelir?
+    ru: Я запросил копию своих личных данных. Как быстро я получу файл?
+    uk: Я запросив копію своїх особистих даних. Як швидко я отримаю файл?
+    de: Ich habe eine Kopie meiner persönlichen Daten angefordert. Wie schnell bekomme ich die Datei?
+    nl: Ik heb een kopie van mijn persoonsgegevens aangevraagd. Hoe snel krijg ik het bestand?
+  reference_answer:
+    en: You receive a file with your data within 72 hours.
+    tr: Verilerinizi içeren dosyayı 72 saat içinde alırsınız.
+    ru: Вы получите файл со своими данными в течение 72 часов.
+    uk: Ви отримаєте файл зі своїми даними протягом 72 годин.
+    de: Sie erhalten die Datei mit Ihren Daten innerhalb von 72 Stunden.
+    nl: U ontvangt het bestand met uw gegevens binnen 72 uur.
+- id: n32
+  article: two-step-login
+  facts:
+  - "10"
+  question:
+    en: I am switching on login with an authenticator app. How many backup codes do I get?
+    tr: Kimlik doğrulama uygulamasıyla girişi açıyorum. Kaç yedek kod alırım?
+    ru: Я включаю вход через приложение-аутентификатор. Сколько резервных кодов я получу?
+    uk: Я вмикаю вхід через застосунок-автентифікатор. Скільки резервних кодів я отримаю?
+    de: Ich schalte die Anmeldung mit einer Authenticator-App ein. Wie viele Ersatzcodes bekomme ich?
+    nl: Ik zet inloggen met een authenticator-app aan. Hoeveel back-upcodes krijg ik?
+  reference_answer:
+    en: You receive 10 backup codes when you switch on two-step login.
+    tr: İki adımlı girişi açtığınızda 10 yedek kod alırsınız.
+    ru: При включении двухэтапного входа вы получаете 10 резервных кодов.
+    uk: Коли ви вмикаєте двоетапний вхід, ви отримуєте 10 резервних кодів.
+    de: Beim Einschalten der zweistufigen Anmeldung erhalten Sie 10 Ersatzcodes.
+    nl: U ontvangt 10 back-upcodes als u inloggen in twee stappen inschakelt.
+- id: n33
+  article: loyalty-points
+  facts:
+  - "500"
+  question:
+    en: How many points do I have to save for a voucher?
+    tr: Bir kupon için kaç puan biriktirmem gerekiyor?
+    ru: Сколько баллов нужно накопить на купон?
+    uk: Скільки балів потрібно назбирати на купон?
+    de: Wie viele Punkte muss ich für einen Gutschein sammeln?
+    nl: Hoeveel punten moet ik sparen voor een waardebon?
+  reference_answer:
+    en: You can exchange 500 points for a voucher of €15.
+    tr: 500 puanı 15 € değerinde bir kuponla değiştirebilirsiniz.
+    ru: Вы можете обменять 500 баллов на купон в 15 €.
+    uk: Ви можете обміняти 500 балів на купон на 15 €.
+    de: Sie können 500 Punkte gegen einen Gutschein über 15 € eintauschen.
+    nl: U kunt 500 punten inwisselen voor een waardebon van € 15.
+- id: n34
+  article: newsletter
+  facts:
+  - "48"
+  question:
+    en: I signed off from your mailing but still get emails. How long does that take?
+    tr: Bülteninizden çıktım ama hâlâ e-posta geliyor. Bu ne kadar sürer?
+    ru: Я отписался от рассылки, но письма всё ещё приходят. Сколько это длится?
+    uk: Я відписався від розсилки, але листи все ще надходять. Скільки це триває?
+    de: Ich habe mich vom Newsletter abgemeldet, bekomme aber noch E-Mails. Wie lange dauert das?
+    nl: Ik heb me afgemeld voor jullie mailing maar krijg nog steeds e-mails. Hoe lang duurt dat?
+  reference_answer:
+    en: It can take up to 48 hours before the newsletter emails stop.
+    tr: Bülten e-postalarının durması 48 saate kadar sürebilir.
+    ru: Может пройти до 48 часов, прежде чем письма рассылки перестанут приходить.
+    uk: Може минути до 48 годин, перш ніж листи розсилки перестануть надходити.
+    de: Es kann bis zu 48 Stunden dauern, bis keine Newsletter-E-Mails mehr kommen.
+    nl: Het kan tot 48 uur duren voordat de nieuwsbrieven stoppen.
+- id: n35
+  article: warranty
+  facts:
+  - "5"
+  question:
+    en: How long is the guarantee on a sofa?
+    tr: Bir kanepenin garantisi ne kadar?
+    ru: Какая гарантия на диван?
+    uk: Яка гарантія на диван?
+    de: Wie lange habe ich Garantie auf ein Sofa?
+    nl: Hoe lang heb ik garantie op een bank?
+  reference_answer:
+    en: Sofas, beds and tables have a warranty of 5 years.
+    tr: Kanepe, yatak ve masaların garantisi 5 yıldır.
+    ru: На диваны, кровати и столы действует гарантия 5 лет.
+    uk: На дивани, ліжка та столи діє гарантія 5 років.
+    de: Sofas, Betten und Tische haben 5 Jahre Garantie.
+    nl: Banken, bedden en tafels hebben 5 jaar garantie.
+- id: n36
+  article: wool-blankets
+  facts:
+  - "30"
+  question:
+    en: How hot may the water be when I wash my wool blanket?
+    tr: Yün battaniyemi yıkarken su en fazla kaç derece olmalı?
+    ru: При какой температуре можно стирать шерстяной плед?
+    uk: За якої температури можна прати вовняний плед?
+    de: Wie heiß darf das Wasser sein, wenn ich meine Wolldecke wasche?
+    nl: Hoe heet mag het water zijn als ik mijn wollen deken was?
+  reference_answer:
+    en: Wash wool blankets on the wool programme at 30 °C.
+    tr: Yün battaniyeleri yün programında 30 °C'de yıkayın.
+    ru: Стирайте шерстяные пледы в режиме «шерсть» при 30 °C.
+    uk: Періть вовняні пледи в режимі «вовна» за 30 °C.
+    de: Waschen Sie Wolldecken im Wollprogramm bei 30 °C.
+    nl: Was wollen dekens op het wolprogramma op 30 °C.
+- id: n37
+  article: cast-iron-pans
+  facts:
+  - "200"
+  question:
+    en: My cast-iron pan is rusty. How hot must the oven be to fix it?
+    tr: Döküm tavam paslandı. Düzeltmek için fırın kaç derece olmalı?
+    ru: Моя чугунная сковорода заржавела. До какой температуры нагреть духовку, чтобы это исправить?
+    uk: Моя чавунна сковорода заіржавіла. До якої температури нагріти духовку, щоб це виправити?
+    de: Meine Gusseisenpfanne rostet. Wie heiß muss der Ofen sein, um das zu beheben?
+    nl: Mijn gietijzeren pan is geroest. Hoe heet moet de oven zijn om dat te herstellen?
+  reference_answer:
+    en: Rub the pan with oil and bake it upside down in the oven at 200 °C for 1 hour.
+    tr: Tavayı yağlayın ve ters çevirerek fırında 200 °C'de 1 saat pişirin.
+    ru: Натрите сковороду маслом и прокалите вверх дном в духовке при 200 °C в течение 1 часа.
+    uk: Натріть сковороду олією і прожарте догори дном у духовці за 200 °C протягом 1 години.
+    de: Reiben Sie die Pfanne mit Öl ein und backen Sie sie umgedreht bei 200 °C 1 Stunde im Ofen.
+    nl: Wrijf de pan in met olie en bak hem ondersteboven 1 uur in de oven op 200 °C.
+- id: n38
+  article: wooden-furniture
+  facts:
+  - "6"
+  question:
+    en: How often should I oil my wooden table?
+    tr: Ahşap masamı ne sıklıkla yağlamalıyım?
+    ru: Как часто нужно обрабатывать деревянный стол маслом?
+    uk: Як часто треба обробляти дерев'яний стіл олією?
+    de: Wie oft sollte ich meinen Holztisch ölen?
+    nl: Hoe vaak moet ik mijn houten tafel oliën?
+  reference_answer:
+    en: Treat oiled wood with our care oil every 6 months.
+    tr: Yağlı ahşabı 6 ayda bir bakım yağımızla yağlayın.
+    ru: Обрабатывайте промасленное дерево нашим маслом каждые 6 месяцев.
+    uk: Обробляйте промаслену деревину нашою олією кожні 6 місяців.
+    de: Behandeln Sie geöltes Holz alle 6 Monate mit unserem Pflegeöl.
+    nl: Behandel geolied hout elke 6 maanden met onze onderhoudsolie.
+- id: n39
+  article: ceramic-tableware
+  facts:
+  - "180"
+  question:
+    en: What is the maximum oven temperature for your plates?
+    tr: Tabaklarınız fırında en fazla kaç dereceye dayanır?
+    ru: Какую максимальную температуру в духовке выдерживают ваши тарелки?
+    uk: Яку максимальну температуру в духовці витримують ваші тарілки?
+    de: Wie heiß darf der Backofen für Ihre Teller höchstens sein?
+    nl: Wat is de maximale oventemperatuur voor jullie borden?
+  reference_answer:
+    en: Our ceramic plates can go in the oven up to 180 °C.
+    tr: Seramik tabaklarımız fırında 180 °C'ye kadar kullanılabilir.
+    ru: Наши керамические тарелки можно ставить в духовку при температуре до 180 °C.
+    uk: Наші керамічні тарілки можна ставити в духовку за температури до 180 °C.
+    de: Unsere Keramikteller können im Ofen bis 180 °C verwendet werden.
+    nl: Onze keramische borden kunnen in de oven tot 180 °C.
+- id: n40
+  article: candles
+  facts:
+  - "4"
+  question:
+    en: How many hours at most can I leave a candle burning?
+    tr: Bir mumu en fazla kaç saat yanık bırakabilirim?
+    ru: Сколько часов максимум может гореть свеча?
+    uk: Скільки годин максимум може горіти свічка?
+    de: Wie viele Stunden darf ich eine Kerze höchstens brennen lassen?
+    nl: Hoeveel uur mag ik een kaars maximaal laten branden?
+  reference_answer:
+    en: Do not burn a candle for more than 4 hours at a time.
+    tr: Bir mumu tek seferde 4 saatten fazla yakmayın.
+    ru: Не жгите свечу дольше 4 часов подряд.
+    uk: Не паліть свічку довше ніж 4 години поспіль.
+    de: Lassen Sie eine Kerze nicht länger als 4 Stunden am Stück brennen.
+    nl: Laat een kaars niet langer dan 4 uur achter elkaar branden.

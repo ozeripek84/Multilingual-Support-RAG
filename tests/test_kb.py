@@ -1,0 +1,19 @@
+import yaml
+
+from supportbot import config, kb
+
+
+def test_every_section_keeps_title_and_address():
+    chunks = kb.load_chunks()
+    assert len({c.article for c in chunks}) == 50
+    for chunk in chunks:
+        assert chunk.title and chunk.heading and chunk.text
+        assert chunk.url.endswith(chunk.article)
+
+
+def test_dev_questions_in_six_languages_find_their_english_article():
+    items = yaml.safe_load((config.ROOT / "evals" / "dev.yaml").read_text(encoding="utf-8"))
+    asked = [(q, i["article"]) for i in items if "article" in i for q in i["question"].values()]
+    found = sum(a in {h.chunk.article for h in kb.knowledge_base().search(q)} for q, a in asked)
+    assert len(asked) == 48
+    assert found >= 40  # measured: 43; a lower number means search got worse

@@ -1,0 +1,43 @@
+[project]
+name = "multilingual-support-bot"
+version = "0.1.0"
+description = "A support bot that answers six languages from English help articles, refuses what it should not answer and hands over to a person when unsure."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "anthropic>=2.25",
+    "fast-langdetect>=1.2",
+    "huggingface-hub>=2.8",
+    "numpy>=2.0",
+    "onnxruntime>=1.32",
+    "openai>=3.76",
+    "python-dotenv>=1.0",
+    "pyyaml>=6.0",
+    "streamlit>=1.69",
+    "tokenizers>=0.23,<1",
+]
+
+[project.scripts]
+bot = "supportbot.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.14"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/supportbot"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["SIM905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
