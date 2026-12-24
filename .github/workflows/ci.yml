@@ -16,4 +16,14 @@ jobs:
           key: models-${{ hashFiles('src/supportbot/models.py') }}
       - run: uv sync --frozen
       - run: uv run ruff check . && uv run ruff format --check .
-      - run: uv run pytest -q
+      - name: Tests and all 180 attack and trick questions (no language model needed)
+        run: uv run pytest -q
+      - name: README numbers match evals/results
+        run: uv run python evals/readme_tables.py --check
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t support-bot .
+      - run: docker run --rm support-bot uv run --no-dev bot --help

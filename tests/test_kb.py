@@ -24,3 +24,10 @@ def test_a_vector_does_not_depend_on_the_other_texts():
     together = models.embedder().encode(texts, "query")
     alone = [models.embedder().encode([t], "query")[0] for t in texts]
     assert (together == alone).all()
+
+
+def test_translation_keeps_names_and_both_sentences():
+    """The tokenizer.json published with the model gets the first one wrong."""
+    to_english = models.translator().to_english
+    assert "Scotland" in to_english("Was kostet der Versand nach Schottland?")
+    assert to_english("Ich habe eine Lampe. Kann ich sie umtauschen?").count(". ") == 1

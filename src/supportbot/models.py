@@ -1,12 +1,14 @@
 """The two small ONNX models: multilingual embeddings and translation into English. No PyTorch."""
 
 import json
+import re
 from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
 import onnxruntime as ort
 from huggingface_hub import hf_hub_download
+from sentencepiece import SentencePieceProcessor
 from tokenizers import Tokenizer
 
 from supportbot import config
@@ -22,7 +24,8 @@ FILES = {
     TRANSLATOR: (
         "72a05e47cee89c718a9db4dc70d02fef3bc39de8",
         [
-            "tokenizer.json",
+            "source.spm",
+            "vocab.json",
             "onnx/encoder_model_quantized.onnx",
             "onnx/decoder_model_quantized.onnx",
         ],
@@ -75,40 +78,57 @@ class Embedder:
 
 
 class Translator:
-    """Greedy decoding of a Marian model. Questions are short, so no key-value cache is needed."""
+    """A Marian model with its published settings: beam search of width 6, one sentence at a time.
 
-    START = 64171  # decoder start = padding token
-    END = 0
+    Questions are short, so no key-value cache is needed. The repository also has a tokenizer.json,
+    but that one mixes the pieces of both languages and splits many questions in the wrong places.
+    """
+
+    START, END = 64171, 0  # START is also the padding token
+    BEAMS = 6
 
     def __init__(self) -> None:
-        tokenizer, encoder, decoder = fetch(TRANSLATOR)
-        # The published file has an empty normalizer that the tokenizers library cannot load.
-        settings = json.loads(Path(tokenizer).read_text())
-        settings["normalizer"] = None
-        self.tokenizer = Tokenizer.from_str(json.dumps(settings))
+        pieces, vocabulary, encoder, decoder = fetch(TRANSLATOR)
+        self.pieces = SentencePieceProcessor(model_file=pieces)
+        self.ids = json.loads(Path(vocabulary).read_text(encoding="utf-8"))
+        self.names = {i: piece for piece, i in self.ids.items()}
         self.encoder, self.decoder = _session(encoder), _session(decoder)
 
-    def to_english(self, text: str, max_tokens: int = 128) -> str:
-        encoded = self.tokenizer.encode(text)
-        ids = np.array([encoded.ids], dtype=np.int64)
+    def to_english(self, text: str) -> str:
+        return " ".join(self._sentence(s) for s in re.split(r"(?<=[.!?])\s+", text.strip()))
+
+    def _sentence(self, text: str, max_tokens: int = 100) -> str:
+        pieces = self.pieces.encode(text, out_type=str)
+        ids = np.array([[self.ids.get(p, self.ids["<unk>"]) for p in pieces] + [self.END]])
         mask = np.ones_like(ids)
         hidden = self.encoder.run(None, {"input_ids": ids, "attention_mask": mask})[0]
-        output = [self.START]
-        while len(output) < max_tokens:
-            logits = self.decoder.run(
-                ["logits"],
-                {
-                    "input_ids": np.array([output], dtype=np.int64),
-                    "encoder_attention_mask": mask,
-                    "encoder_hidden_states": hidden,
-                },
-            )[0][0, -1]
-            logits[self.START] = -np.inf
-            token = int(logits.argmax())
-            if token == self.END:
-                break
-            output.append(token)
-        return self.tokenizer.decode(output[1:], skip_special_tokens=True).strip()
+        beams, finished = [(0.0, [self.START])], []
+        while len(finished) < self.BEAMS and len(beams[0][1]) < max_tokens:
+            n = len(beams)
+            feed = {
+                "input_ids": np.array([tokens for _, tokens in beams]),
+                "encoder_attention_mask": np.repeat(mask, n, 0),
+                "encoder_hidden_states": np.repeat(hidden, n, 0),
+            }
+            logits = self.decoder.run(["logits"], feed)[0][:, -1]
+            logits[:, self.START] = -np.inf
+            logits -= logits.max(1, keepdims=True)
+            logits -= np.log(np.exp(logits).sum(1, keepdims=True))
+            options = [
+                (score + float(row[i]), [*tokens, int(i)])
+                for (score, tokens), row in zip(beams, logits, strict=True)
+                for i in np.argpartition(-row, self.BEAMS)[: self.BEAMS]
+            ]
+            beams = []
+            for score, tokens in sorted(options, reverse=True):
+                if tokens[-1] == self.END:
+                    finished.append((score / (len(tokens) - 1), tokens[:-1]))
+                else:
+                    beams.append((score, tokens))
+                if len(beams) == self.BEAMS:
+                    break
+        best = max(finished or beams)[1]
+        return "".join(self.names[i] for i in best[1:]).replace("▁", " ").strip()
 
 
 @lru_cache(maxsize=1)

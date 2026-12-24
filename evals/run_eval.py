@@ -4,8 +4,9 @@
 2. gates: language detection, input gate and output gate, without a language model
 3. bot: the whole bot, gates off and on, with a scripted model and with the configured model
 
-The configured model's drafts are stored in evals/results/, so the tables can be rebuilt without
-the model. Use --fresh to ask the model again, --only to run one part.
+A full run ends by writing the numbers into README.md. The configured model's drafts are stored in
+evals/results/, so the tables can be rebuilt without the model. Use --fresh to ask the model again,
+--only to run one part (README.md is then left alone).
 """
 
 import argparse
@@ -18,6 +19,7 @@ import time
 from collections import Counter, defaultdict
 
 import numpy as np
+import readme_tables
 import scoring
 from data import RESULTS, Item, load
 
@@ -329,6 +331,8 @@ def main() -> None:
             whole_bot(model_name(), lambda item: drafts)
         finally:
             drafts.store()
+    if args.only is None:
+        readme_tables.main()
 
 
 if __name__ == "__main__":
