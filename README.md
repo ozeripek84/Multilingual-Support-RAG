@@ -1,6 +1,6 @@
 *Work in progress: search works, the bot and the measurements are being built.*
 
-# multilingual-support-bot
+# Multilingual-Support-RAG
 
 Help articles are often written in one language while customers ask in many. This support bot will
 answer questions in English, Turkish, Russian, Ukrainian, German and Dutch from English articles,
