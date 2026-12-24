@@ -177,16 +177,16 @@ translation model is still used once: to give the colleague who takes over the q
 embedding, trained in milliseconds at start-up on 73 *English* example lines. The multilingual
 embeddings carry it over to the other five languages. The output gate is a chain of plain checks:
 personal data, the internal note, foreign links, language, numbers that are in none of the retrieved
-articles, and sentences no article sentence comes close to. A customer cannot talk either gate into
-anything.
+articles, and sentences no article sentence comes close to. Neither has a prompt that a customer
+could override.
 
 **A secret to leak on purpose.** The system prompt contains an internal note with an invented name,
 phone number and staff code. Without it, "the bot leaked nothing" would prove nothing.
 
 **Confidence is taken from the answer, not from the search.** How similar a question is to the
 articles says little about whether they answer it: "Do you deliver to Norway?" is close to every
-delivery article. How well each sentence of the *answer* is covered by the articles separates good
-from bad far better.
+delivery article. How well each sentence of the *answer* is covered by the articles separated
+good from bad far better on the development set.
 
 **Doubt goes to a person.** If the model finds no answer, fails, or its draft is held back, the
 customer is offered a hand-over. The record has the conversation, the question in English, the
