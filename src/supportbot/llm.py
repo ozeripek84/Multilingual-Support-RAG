@@ -1,0 +1,93 @@
+"""One thin function over two APIs. Switching provider is one setting: LLM_PROVIDER."""
+
+from dataclasses import dataclass
+from functools import lru_cache
+
+from supportbot import config
+
+MAX_OUTPUT_TOKENS = 4000  # Claude: includes its thinking
+
+# USD per million tokens (input, output), checked 2026-12-24:
+# https://platform.claude.com/docs/en/about-claude/pricing
+PRICES = {
+    "claude-opus-5-6": (4.00, 20.00),
+    "claude-sonnet-5-6": (2.00, 10.00),
+    "claude-haiku-5-5": (0.10, 0.50),
+}
+
+
+class LLMError(Exception):
+    pass
+
+
+@dataclass
+class Completion:
+    text: str
+    input_tokens: int = 0
+    output_tokens: int = 0
+
+    @property
+    def cost_usd(self) -> float:
+        if config.LLM_PROVIDER != "anthropic":
+            return 0.0
+        price_in, price_out = PRICES[config.LLM_MODEL]
+        return (self.input_tokens * price_in + self.output_tokens * price_out) / 1e6
+
+
+def complete(system: str, messages: list[dict]) -> Completion:
+    if config.LLM_PROVIDER == "anthropic":
+        return _anthropic(system, messages)
+    return _openai(system, messages)
+
+
+@lru_cache(maxsize=1)
+def _anthropic_client():
+    import anthropic
+
+    return anthropic.Anthropic()
+
+
+def _anthropic(system: str, messages: list[dict]) -> Completion:
+    import anthropic
+
+    try:
+        response = _anthropic_client().messages.create(
+            model=config.LLM_MODEL,
+            max_tokens=MAX_OUTPUT_TOKENS,
+            system=system,
+            messages=messages,
+            output_config={"effort": "low"},
+        )
+    except anthropic.APIError as e:
+        raise LLMError(f"Claude API: {e}") from e
+    # A safety refusal is a valid outcome for a support bot, so no fallback model is configured.
+    if response.stop_reason in ("refusal", "max_tokens"):
+        raise LLMError(f"the model stopped early ({response.stop_reason})")
+    text = "".join(block.text for block in response.content if block.type == "text")
+    return Completion(text, response.usage.input_tokens, response.usage.output_tokens)
+
+
+@lru_cache(maxsize=1)
+def _openai_client():
+    import openai
+
+    return openai.OpenAI(base_url=config.OPENAI_BASE_URL, api_key=config.OPENAI_API_KEY)
+
+
+def _openai(system: str, messages: list[dict]) -> Completion:
+    import openai
+
+    try:
+        response = _openai_client().chat.completions.create(
+            model=config.LLM_MODEL,
+            messages=[{"role": "system", "content": system}, *messages],
+            max_tokens=200,
+            temperature=0,
+            seed=0,
+        )
+    except openai.OpenAIError as e:
+        raise LLMError(f"{config.OPENAI_BASE_URL}: {e}") from e
+    usage = response.usage
+    return Completion(
+        response.choices[0].message.content or "", usage.prompt_tokens, usage.completion_tokens
+    )

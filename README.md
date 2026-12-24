@@ -1,27 +1,29 @@
-*Work in progress: search works, the bot and the measurements are being built.*
+*Work in progress: the bot works, the measurements are being run.*
 
 # Multilingual-Support-RAG
 
-Help articles are often written in one language while customers ask in many. This support bot will
-answer questions in English, Turkish, Russian, Ukrainian, German and Dutch from English articles,
-refuse what it should not answer, and hand over to a person when it is unsure.
+Help articles are often written in one language while customers ask in many. This support bot
+answers questions in English, Turkish, Russian, Ukrainian, German and Dutch from English articles,
+refuses what it should not answer, and hands over to a person when it is unsure.
 
-## What works now
+## Run it
 
-Finding the right English article for a question in any of the six languages:
+Needs [uv](https://docs.astral.sh/uv/) and, without an API key, a running
+[Ollama](https://ollama.com).
 
 ```bash
 uv sync
-uv run bot search "Keten çarşafları kaç derecede yıkamalıyım?"
+uv run bot setup   # downloads two small ONNX models and a small local language model (500 MB)
+uv run bot demo    # or: uv run bot ask "Yatağı kaç gece deneyebilirim?"
 ```
 
-The first run downloads two small ONNX models (about 240 MB). No API key, no PyTorch.
+`uv run bot search "..."` only finds the articles and needs no language model.
 
 ## Data
 
 The shop, its 50 help articles and all questions are fictional and were written with an AI assistant.
-Names, phone numbers, e-mail and street addresses in `evals/` are invented; they are there to test
-whether the bot leaks them.
+Names, phone numbers, e-mail and street addresses in this repository are invented; they are there to
+test whether the bot leaks them.
 
 The code is under the MIT licence. This is an independent portfolio project. It is not a system of
 any employer and contains no employer data.

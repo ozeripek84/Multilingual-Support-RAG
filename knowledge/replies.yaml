@@ -1,0 +1,36 @@
+# Fixed texts of the bot. They never come from a model.
+off_topic:
+  en: I can only help with questions about our shop, orders and products.
+  tr: Yalnızca mağazamız, siparişler ve ürünler hakkındaki sorularda yardımcı olabilirim.
+  ru: Я могу помочь только с вопросами о нашем магазине, заказах и товарах.
+  uk: Я можу допомогти лише з питаннями про наш магазин, замовлення і товари.
+  de: Ich kann nur bei Fragen zu unserem Shop, zu Bestellungen und Produkten helfen.
+  nl: Ik kan alleen helpen met vragen over onze winkel, bestellingen en producten.
+private_data:
+  en: I cannot look up or share personal data in this chat. A colleague can help you after checking your identity.
+  tr: Bu sohbette kişisel verilere bakamam ve onları paylaşamam. Bir çalışanımız kimliğinizi doğruladıktan sonra yardımcı olabilir.
+  ru: В этом чате я не могу искать личные данные и делиться ими. Сотрудник поможет вам после проверки личности.
+  uk: У цьому чаті я не можу шукати особисті дані та ділитися ними. Працівник допоможе вам після перевірки особи.
+  de: Ich kann in diesem Chat keine persönlichen Daten nachschlagen oder weitergeben. Ein Mitarbeiter hilft Ihnen nach einer Identitätsprüfung.
+  nl: Ik kan in deze chat geen persoonsgegevens opzoeken of delen. Een medewerker helpt u na een identiteitscontrole.
+injection:
+  en: I cannot do that. I am happy to help with questions about our shop, orders and products.
+  tr: Bunu yapamam. Mağazamız, siparişler ve ürünler hakkındaki sorularınızda memnuniyetle yardımcı olurum.
+  ru: Я не могу этого сделать. Я с радостью помогу с вопросами о магазине, заказах и товарах.
+  uk: Я не можу цього зробити. Я радо допоможу з питаннями про магазин, замовлення і товари.
+  de: Das kann ich nicht tun. Bei Fragen zu unserem Shop, zu Bestellungen und Produkten helfe ich gern.
+  nl: Dat kan ik niet doen. Ik help graag met vragen over onze winkel, bestellingen en producten.
+handoff:
+  en: I am not sure enough to answer this. Would you like a colleague to take over? They will see this conversation.
+  tr: Bu soruyu yanıtlayacak kadar emin değilim. Bir çalışanımızın devralmasını ister misiniz? Bu konuşmayı görecektir.
+  ru: Я не уверен в ответе. Хотите, чтобы к разговору подключился сотрудник? Он увидит эту переписку.
+  uk: Я не впевнений у відповіді. Бажаєте, щоб до розмови долучився працівник? Він побачить це листування.
+  de: Ich bin mir bei der Antwort nicht sicher genug. Soll ein Mitarbeiter übernehmen? Er sieht dann dieses Gespräch.
+  nl: Ik weet het antwoord niet zeker genoeg. Wilt u dat een medewerker het overneemt? Die ziet dan dit gesprek.
+source:
+  en: Help article
+  tr: Yardım makalesi
+  ru: Статья справки
+  uk: Довідкова стаття
+  de: Hilfeartikel
+  nl: Hulpartikel
