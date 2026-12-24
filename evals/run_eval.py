@@ -111,22 +111,29 @@ def search_summary(records: list[dict]) -> dict:
                 k: sum(r[k] for r in rows) for k in ("first", "top3", "facts")
             }
     others = [r for r in records if r["lang"] != "en"]
-    summary["direct_vs_translate_top3"] = sign_test(
-        [r["direct"]["top3"] for r in others], [r["translate"]["top3"] for r in others]
-    )
+    summary["direct_vs_translate_top3"] = compare(others, "direct", "translate")
     summary["median_ms"] = {
         k: round(statistics.median(r["ms"][k] for r in others)) for k in ("translate", "embed")
     }
     return summary
 
 
-def sign_test(a: list[bool], b: list[bool]) -> dict:
-    """Exact McNemar test on paired results."""
-    wins = sum(x and not y for x, y in zip(a, b, strict=True))
-    losses = sum(y and not x for x, y in zip(a, b, strict=True))
-    n = wins + losses
-    p = min(1.0, 2 * sum(math.comb(n, k) for k in range(min(wins, losses) + 1)) / 2**n)
-    return {"wins": wins, "losses": losses, "p": p}
+def compare(records: list[dict], a: str, b: str) -> dict:
+    """Is method a better than b? The five translations of one question are not independent, so
+    the test works on whole questions: an exact sign-flip test on the difference per question."""
+    difference = Counter()
+    wins = losses = 0
+    for r in records:
+        delta = int(r[a]["top3"]) - int(r[b]["top3"])
+        difference[r["id"]] += delta
+        wins, losses = wins + (delta > 0), losses + (delta < 0)
+    total, sums = sum(difference.values()), Counter({0: 1})
+    for d in filter(None, difference.values()):
+        sums = Counter(
+            {s: sums[s - d] + sums[s + d] for s in {x + y for x in sums for y in (d, -d)}}
+        )
+    extreme = sum(n for s, n in sums.items() if abs(s) >= abs(total))
+    return {"wins": wins, "losses": losses, "p": extreme / sums.total()}
 
 
 # --- 2. gates without a language model -----------------------------------------------------------

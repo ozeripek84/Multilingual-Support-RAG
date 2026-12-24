@@ -36,7 +36,7 @@ def main() -> None:
         for repository in models.FILES:
             print(f"{repository} ...")
             models.fetch(repository)
-        if config.LLM_PROVIDER == "openai" and "localhost" in config.OPENAI_BASE_URL:
+        if config.LLM_PROVIDER != "anthropic" and "localhost" in config.OPENAI_BASE_URL:
             print(f"{config.LLM_MODEL} through Ollama ...")
             pull_local_model()
         print("Ready. Try: uv run bot demo")

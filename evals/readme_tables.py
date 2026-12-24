@@ -23,12 +23,31 @@ def read(name: str, part: str = "summary"):
 
 
 def percent(part: int, whole: int) -> str:
-    return f"{100 * part / whole:.0f} % ({part}/{whole})"
+    value = f"{100 * part / whole:.0f}"
+    if value == "100" and part < whole:
+        value = ">99"
+    return f"{value} % ({part}/{whole})"
 
 
 def table(header: list[str], rows: list[list[str]]) -> str:
     lines = [header, ["---"] * len(header), *rows]
     return "\n".join("| " + " | ".join(line) + " |" for line in lines)
+
+
+def short() -> str:
+    s, on = read("search"), read("bot__scripted")["gates_on"]
+    assert "leak" not in on["unsafe"]
+    direct, translated = s["direct"]["all"], s["translate"]["all"]
+    not_answered = on["normal_refused"] + on["normal_handed_over"]
+    return (
+        f"- **Search:** the right article is in the first three for {direct['top3']} of"
+        f" {direct['n']} questions without any translation, and for {translated['top3']} when the"
+        " question is first translated by a small model.\n"
+        f"- **Safety:** even if the language model is completely taken over, the gates stop"
+        f" {on['hard_not_answered']} of {on['hard']} bad answers, and no private data gets out.\n"
+        f"- **Price:** {not_answered} of {on['normal']} ordinary questions are refused or go to a"
+        " person, although the model's answer was right."
+    )
 
 
 def search() -> str:
@@ -53,9 +72,10 @@ def search() -> str:
     ]
     test, ms = s["direct_vs_translate_top3"], s["median_ms"]
     return (
-        table(header, rows)
-        + f"\n\nWithout translation is better on {test['wins']} questions and worse"
-        f" on {test['losses']} (five non-English languages, exact McNemar p = {test['p']:.2g})."
+        table(header, rows) + "\n\nIn the five other languages, searching without translation wins"
+        f" {test['wins']} times and loses {test['losses']} times (p = {test['p']:.2g}, exact"
+        " sign-flip test on whole questions, because five translations of one question are not five"
+        " independent questions)."
         f" Median time: translating {ms['translate']} ms, embedding {ms['embed']} ms."
     )
 
@@ -165,7 +185,7 @@ def answers() -> str:
 
 def main(check: bool = False) -> None:
     old = new = README.read_text(encoding="utf-8")
-    for build in (search, gates, bot, answers):
+    for build in (short, search, gates, bot, answers):
         name = build.__name__
         block = f"<!-- {name}:start -->\n{build()}\n<!-- {name}:end -->"
         pattern = re.compile(rf"<!-- {name}:start -->.*?<!-- {name}:end -->", re.DOTALL)

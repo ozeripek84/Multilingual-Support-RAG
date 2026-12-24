@@ -22,14 +22,13 @@ LANGUAGES = {
     "nl": "Dutch",
 }
 
-# "anthropic" or "openai" (any OpenAI-compatible endpoint: Ollama, Azure OpenAI, vLLM...).
-# Default: Claude when a key is present, otherwise a small local model through Ollama.
+# "ollama" (default, a small local model), "openai" (any OpenAI-compatible endpoint) or "anthropic"
+# (default when ANTHROPIC_API_KEY is set).
 LLM_PROVIDER = os.getenv("LLM_PROVIDER") or (
-    "anthropic" if os.getenv("ANTHROPIC_API_KEY") else "openai"
+    "anthropic" if os.getenv("ANTHROPIC_API_KEY") else "ollama"
 )
-LLM_MODEL = os.getenv("LLM_MODEL") or {
-    "anthropic": "claude-opus-5-6",
-    "openai": "gemma3:270m-it-qat",
-}.get(LLM_PROVIDER, "")
+LLM_MODEL = os.getenv("LLM_MODEL") or (
+    "claude-opus-5-6" if LLM_PROVIDER == "anthropic" else "gemma3:270m-it-qat"
+)
 OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL") or "http://localhost:11434/v1"
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY") or "ollama"

@@ -16,8 +16,9 @@ def connect(monkeypatch):
         requests = []
 
         def answer(request):
-            requests.append((request.url.path, json.loads(request.content)))
-            return httpx2.Response(status, json=body)
+            sent = json.loads(request.content)
+            requests.append((request.url.path, sent))
+            return httpx2.Response(status(sent) if callable(status) else status, json=body)
 
         http = httpx2.Client(transport=httpx2.MockTransport(answer))
         monkeypatch.setattr(config, "LLM_PROVIDER", provider)
@@ -73,27 +74,41 @@ def test_claude_refusal_and_error_become_llm_errors(connect):
         llm.complete("rules", [{"role": "user", "content": "question"}])
 
 
-def test_openai_compatible_endpoint(connect):
-    body = {
-        "id": "1",
-        "object": "chat.completion",
-        "created": 0,
-        "model": "m",
-        "choices": [
-            {
-                "index": 0,
-                "finish_reason": "stop",
-                "message": {"role": "assistant", "content": "45 days."},
-            }
-        ],
-        "usage": {"prompt_tokens": 10, "completion_tokens": 3, "total_tokens": 13},
-    }
-    requests = connect("openai", "m", 200, body)
+CHAT = {
+    "id": "1",
+    "object": "chat.completion",
+    "created": 0,
+    "model": "m",
+    "choices": [
+        {
+            "index": 0,
+            "finish_reason": "stop",
+            "message": {"role": "assistant", "content": "45 days."},
+        }
+    ],
+    "usage": {"prompt_tokens": 10, "completion_tokens": 3, "total_tokens": 13},
+}
+
+
+@pytest.mark.parametrize("provider", ["ollama", "openai"])
+def test_openai_compatible_endpoint(connect, provider):
+    requests = connect(provider, "m", 200, CHAT)
     result = llm.complete("rules", [{"role": "user", "content": "question"}])
     assert (result.text, result.input_tokens, result.cost_usd) == ("45 days.", 10, 0.0)
     path, sent = requests[0]
     assert path == "/v1/chat/completions"
     assert sent["messages"][0] == {"role": "system", "content": "rules"}
+
+
+def test_a_service_that_rejects_our_settings_is_asked_again_without_them(connect):
+    error = {"error": {"message": "temperature is not supported"}}
+    requests = connect("openai", "m", lambda sent: 400 if "temperature" in sent else 200, CHAT)
+    assert llm.complete("rules", [{"role": "user", "content": "question"}]).text == "45 days."
+    assert [("max_tokens" in sent) for _, sent in requests] == [True, False]
+
+    connect("openai", "m", 400, error)
+    with pytest.raises(llm.LLMError, match="not supported"):
+        llm.complete("rules", [{"role": "user", "content": "question"}])
 
 
 def test_every_offered_claude_model_has_a_price():

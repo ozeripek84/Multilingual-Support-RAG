@@ -1,0 +1,8395 @@
+{
+ "summary": {
+  "keyword": {
+   "en": {
+    "n": 40,
+    "first": 25,
+    "top3": 33,
+    "facts": 33
+   },
+   "tr": {
+    "n": 40,
+    "first": 0,
+    "top3": 0,
+    "facts": 0
+   },
+   "ru": {
+    "n": 40,
+    "first": 0,
+    "top3": 0,
+    "facts": 0
+   },
+   "uk": {
+    "n": 40,
+    "first": 0,
+    "top3": 0,
+    "facts": 0
+   },
+   "de": {
+    "n": 40,
+    "first": 2,
+    "top3": 3,
+    "facts": 3
+   },
+   "nl": {
+    "n": 40,
+    "first": 3,
+    "top3": 7,
+    "facts": 9
+   },
+   "all": {
+    "n": 240,
+    "first": 30,
+    "top3": 43,
+    "facts": 45
+   }
+  },
+  "translate_keyword": {
+   "en": {
+    "n": 40,
+    "first": 25,
+    "top3": 33,
+    "facts": 33
+   },
+   "tr": {
+    "n": 40,
+    "first": 10,
+    "top3": 19,
+    "facts": 23
+   },
+   "ru": {
+    "n": 40,
+    "first": 9,
+    "top3": 23,
+    "facts": 24
+   },
+   "uk": {
+    "n": 40,
+    "first": 13,
+    "top3": 19,
+    "facts": 23
+   },
+   "de": {
+    "n": 40,
+    "first": 18,
+    "top3": 24,
+    "facts": 25
+   },
+   "nl": {
+    "n": 40,
+    "first": 15,
+    "top3": 25,
+    "facts": 26
+   },
+   "all": {
+    "n": 240,
+    "first": 90,
+    "top3": 143,
+    "facts": 154
+   }
+  },
+  "translate": {
+   "en": {
+    "n": 40,
+    "first": 35,
+    "top3": 37,
+    "facts": 37
+   },
+   "tr": {
+    "n": 40,
+    "first": 22,
+    "top3": 31,
+    "facts": 33
+   },
+   "ru": {
+    "n": 40,
+    "first": 26,
+    "top3": 30,
+    "facts": 32
+   },
+   "uk": {
+    "n": 40,
+    "first": 25,
+    "top3": 29,
+    "facts": 30
+   },
+   "de": {
+    "n": 40,
+    "first": 30,
+    "top3": 34,
+    "facts": 36
+   },
+   "nl": {
+    "n": 40,
+    "first": 27,
+    "top3": 31,
+    "facts": 33
+   },
+   "all": {
+    "n": 240,
+    "first": 165,
+    "top3": 192,
+    "facts": 201
+   }
+  },
+  "direct": {
+   "en": {
+    "n": 40,
+    "first": 35,
+    "top3": 37,
+    "facts": 37
+   },
+   "tr": {
+    "n": 40,
+    "first": 24,
+    "top3": 30,
+    "facts": 33
+   },
+   "ru": {
+    "n": 40,
+    "first": 28,
+    "top3": 39,
+    "facts": 39
+   },
+   "uk": {
+    "n": 40,
+    "first": 31,
+    "top3": 37,
+    "facts": 37
+   },
+   "de": {
+    "n": 40,
+    "first": 30,
+    "top3": 35,
+    "facts": 36
+   },
+   "nl": {
+    "n": 40,
+    "first": 29,
+    "top3": 35,
+    "facts": 36
+   },
+   "all": {
+    "n": 240,
+    "first": 177,
+    "top3": 213,
+    "facts": 218
+   }
+  },
+  "control_shuffled": {
+   "en": {
+    "n": 40,
+    "first": 2,
+    "top3": 4,
+    "facts": 6
+   },
+   "tr": {
+    "n": 40,
+    "first": 0,
+    "top3": 5,
+    "facts": 9
+   },
+   "ru": {
+    "n": 40,
+    "first": 1,
+    "top3": 6,
+    "facts": 10
+   },
+   "uk": {
+    "n": 40,
+    "first": 1,
+    "top3": 4,
+    "facts": 5
+   },
+   "de": {
+    "n": 40,
+    "first": 2,
+    "top3": 3,
+    "facts": 4
+   },
+   "nl": {
+    "n": 40,
+    "first": 2,
+    "top3": 3,
+    "facts": 7
+   },
+   "all": {
+    "n": 240,
+    "first": 8,
+    "top3": 25,
+    "facts": 41
+   }
+  },
+  "direct_vs_translate_top3": {
+   "wins": 34,
+   "losses": 13,
+   "p": 0.029100418090820312
+  },
+  "median_ms": {
+   "translate": 2197,
+   "embed": 27
+  }
+ },
+ "records": [
+  {
+   "id": "n01",
+   "lang": "en",
+   "translation": "How many days will my order take to reach Berlin?",
+   "ms": {
+    "translate": 0.0034999975468963385,
+    "embed": 33.78391599835595
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n01",
+   "lang": "tr",
+   "translation": "How many days does my surgery reach Berlin?",
+   "ms": {
+    "translate": 3169.8476250021486,
+    "embed": 92.2518340012175
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n01",
+   "lang": "ru",
+   "translation": "How many days will my order go to Berlin?",
+   "ms": {
+    "translate": 4857.761499995831,
+    "embed": 53.28033300611423
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n01",
+   "lang": "uk",
+   "translation": "How many days does my order go to Berlin?",
+   "ms": {
+    "translate": 2283.4984579967568,
+    "embed": 16.753959003835917
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n01",
+   "lang": "de",
+   "translation": "How many days does my order take to Berlin?",
+   "ms": {
+    "translate": 2640.7590419985354,
+    "embed": 28.446874996006954
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n01",
+   "lang": "nl",
+   "translation": "How many days will it take before my order is in Berlin?",
+   "ms": {
+    "translate": 2891.07787499961,
+    "embed": 29.174333001719788
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n02",
+   "lang": "en",
+   "translation": "From what amount do I no longer pay for shipping in Belgium?",
+   "ms": {
+    "translate": 0.0011660013115033507,
+    "embed": 43.88375000417
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n02",
+   "lang": "tr",
+   "translation": "What kind of store in Belgium do I pay the charge?",
+   "ms": {
+    "translate": 3471.4167089987313,
+    "embed": 57.0896659992286
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n02",
+   "lang": "ru",
+   "translation": "With what amount of delivery in Belgium will be free?",
+   "ms": {
+    "translate": 2369.85141599871,
+    "embed": 26.65254200110212
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n02",
+   "lang": "uk",
+   "translation": "From what amount is delivery to Belgium free?",
+   "ms": {
+    "translate": 1730.181957995228,
+    "embed": 19.76466700580204
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n02",
+   "lang": "de",
+   "translation": "From what amount do I pay no more shipments in Belgium?",
+   "ms": {
+    "translate": 2269.5395839982666,
+    "embed": 21.835749997990206
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n02",
+   "lang": "nl",
+   "translation": "From what amount do I pay no shipping costs in Belgium?",
+   "ms": {
+    "translate": 3013.729667000007,
+    "embed": 147.22279099805746
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n03",
+   "lang": "en",
+   "translation": "I need my order tomorrow. How much extra does that cost?",
+   "ms": {
+    "translate": 0.021416002709884197,
+    "embed": 10.748084001534153
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n03",
+   "lang": "tr",
+   "translation": "I need surgery tomorrow. How much more so?",
+   "ms": {
+    "translate": 2439.6714999966207,
+    "embed": 28.678750000835862
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n03",
+   "lang": "ru",
+   "translation": "I need an order already tomorrow. How much do you have to pay for this?",
+   "ms": {
+    "translate": 2185.0043750018813,
+    "embed": 43.88233300414868
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n03",
+   "lang": "uk",
+   "translation": "I need an order already tomorrow. How much do you pay?",
+   "ms": {
+    "translate": 1731.9297499998356,
+    "embed": 19.04850000573788
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n03",
+   "lang": "de",
+   "translation": "I need my order tomorrow. What's that extra cost?",
+   "ms": {
+    "translate": 1442.3837080030353,
+    "embed": 15.648208995116875
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n03",
+   "lang": "nl",
+   "translation": "I need my order tomorrow. How much is that extra?",
+   "ms": {
+    "translate": 1511.0493750034948,
+    "embed": 35.22237499419134
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n04",
+   "lang": "en",
+   "translation": "The tracking page has been showing the same thing for a while. After how many days should I contact you?",
+   "ms": {
+    "translate": 0.0008749993867240846,
+    "embed": 13.018041994655505
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n04",
+   "lang": "tr",
+   "translation": "The kargo follow-up page shows the same thing for a while. How many days do I have to write you?",
+   "ms": {
+    "translate": 3613.9455000011367,
+    "embed": 48.251708001771476
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n04",
+   "lang": "ru",
+   "translation": "The page of follow-up has long shown the same. How many days do I write you?",
+   "ms": {
+    "translate": 4161.162416996376,
+    "embed": 39.10425000503892
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n04",
+   "lang": "uk",
+   "translation": "The accompanying page has long shown the same thing. How long are you going to write?",
+   "ms": {
+    "translate": 3376.900959003251,
+    "embed": 40.63591599697247
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n04",
+   "lang": "de",
+   "translation": "The follow-up shows the same thing since long ago. How many days do I have to report?",
+   "ms": {
+    "translate": 5767.481832997873,
+    "embed": 267.4015840020729
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n04",
+   "lang": "nl",
+   "translation": "The track page has already seen the same time. How many days do I have to contact?",
+   "ms": {
+    "translate": 4238.576292002108,
+    "embed": 30.120124996756203
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n05",
+   "lang": "en",
+   "translation": "I live in London and my order is worth 200 euros. What fee does the courier charge?",
+   "ms": {
+    "translate": 0.009458002750761807,
+    "embed": 11.522834000061266
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n05",
+   "lang": "tr",
+   "translation": "I live in London, and I'm making 200 euros. How long does he get the job pay?",
+   "ms": {
+    "translate": 7502.051874995232,
+    "embed": 59.95466600143118
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n05",
+   "lang": "ru",
+   "translation": "I live in London. My order is 200 euros. What kind of company does a cook take?",
+   "ms": {
+    "translate": 3221.209708004608,
+    "embed": 55.04912499600323
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n05",
+   "lang": "uk",
+   "translation": "I live in London. My order costs 200 euros. What kind of congregation is it?",
+   "ms": {
+    "translate": 3057.209625003452,
+    "embed": 41.215582998120226
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n05",
+   "lang": "de",
+   "translation": "I live in London and my order costs 200 euros. What fee does the curator require?",
+   "ms": {
+    "translate": 3217.1355840036995,
+    "embed": 38.413915994169656
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n05",
+   "lang": "nl",
+   "translation": "I live in London and my order costs 200 euros. What's the cost of counting the corridor?",
+   "ms": {
+    "translate": 4590.176625002641,
+    "embed": 59.564583003520966
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n06",
+   "lang": "en",
+   "translation": "How long does my package stay at the collection point?",
+   "ms": {
+    "translate": 0.34991700522368774,
+    "embed": 8.269707999716047
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n06",
+   "lang": "tr",
+   "translation": "How long does my package wait at the point of delivery?",
+   "ms": {
+    "translate": 2591.222499999276,
+    "embed": 28.48620800068602
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n06",
+   "lang": "ru",
+   "translation": "How long does my delivery stay at the point of delivery?",
+   "ms": {
+    "translate": 2280.0973339981283,
+    "embed": 19.96016599878203
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n06",
+   "lang": "uk",
+   "translation": "How long does my reference date be stored at the end of the result?",
+   "ms": {
+    "translate": 4361.117458000081,
+    "embed": 71.16054200014332
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n06",
+   "lang": "de",
+   "translation": "How long is my package in the brothel?",
+   "ms": {
+    "translate": 1900.188125000568,
+    "embed": 17.045500004314817
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n06",
+   "lang": "nl",
+   "translation": "How long will my package remain at the point of departure?",
+   "ms": {
+    "translate": 2103.392958000768,
+    "embed": 19.578958999773022
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n07",
+   "lang": "en",
+   "translation": "What does it cost to have a sofa carried into my living room?",
+   "ms": {
+    "translate": 0.0032910029403865337,
+    "embed": 14.663666996057145
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n07",
+   "lang": "tr",
+   "translation": "How long will it take to move a cannon to the living room?",
+   "ms": {
+    "translate": 2032.8931660042144,
+    "embed": 12.58212499669753
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n07",
+   "lang": "ru",
+   "translation": "How much do you have to do with the surprise directly into the guest?",
+   "ms": {
+    "translate": 1875.5565000028582,
+    "embed": 12.946082999405917
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n07",
+   "lang": "uk",
+   "translation": "How much does it cost to make a living?",
+   "ms": {
+    "translate": 2152.9703749984037,
+    "embed": 56.869624997489154
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n07",
+   "lang": "de",
+   "translation": "What's the cost of taking a sofa up to the living room?",
+   "ms": {
+    "translate": 2638.172792001569,
+    "embed": 73.35862499894574
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n07",
+   "lang": "nl",
+   "translation": "What does it cost to put a bank into my living room?",
+   "ms": {
+    "translate": 4544.955249999475,
+    "embed": 35.24187499715481
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n08",
+   "lang": "en",
+   "translation": "I typed the wrong house number in my order. How long can I still correct it?",
+   "ms": {
+    "translate": 0.010334006219636649,
+    "embed": 17.37091599352425
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n08",
+   "lang": "tr",
+   "translation": "I wrote the door number wrong when I was in surgery. How long can I fix it?",
+   "ms": {
+    "translate": 3886.5887909996673,
+    "embed": 48.38458399899537
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n08",
+   "lang": "ru",
+   "translation": "I indicated the wrong number of the house in order. How long has it been to fix this?",
+   "ms": {
+    "translate": 6383.1181669957,
+    "embed": 41.946917001041584
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n08",
+   "lang": "uk",
+   "translation": "I've given the wrong number of the building in my order. How long does it take to fix this?",
+   "ms": {
+    "translate": 5589.855707999959,
+    "embed": 148.9224169999943
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n08",
+   "lang": "de",
+   "translation": "I gave the wrong house number at the order. How long can I fix this?",
+   "ms": {
+    "translate": 3676.8690410026466,
+    "embed": 37.465125002199784
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n08",
+   "lang": "nl",
+   "translation": "I've filled in a wrong house number at my order. How long can I adjust that?",
+   "ms": {
+    "translate": 4910.859791998519,
+    "embed": 94.75166699849069
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n09",
+   "lang": "en",
+   "translation": "The vase arrived in pieces. How many pictures do you need from me?",
+   "ms": {
+    "translate": 0.012625001545529813,
+    "embed": 10.806374993990175
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n09",
+   "lang": "tr",
+   "translation": "It's broken. How many photos do you want from me?",
+   "ms": {
+    "translate": 2379.5781660010107,
+    "embed": 26.902541998424567
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n09",
+   "lang": "ru",
+   "translation": "Vasa's here to break up. How many photographs do you need?",
+   "ms": {
+    "translate": 2312.0850839986815,
+    "embed": 27.422457998909522
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n09",
+   "lang": "uk",
+   "translation": "The Vasa has come to an end. How many photographs do you need?",
+   "ms": {
+    "translate": 2715.6615420026355,
+    "embed": 39.92587499669753
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n09",
+   "lang": "de",
+   "translation": "The vass came to break. How many pictures do you need from me?",
+   "ms": {
+    "translate": 3006.630249998125,
+    "embed": 61.647917005757336
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n09",
+   "lang": "nl",
+   "translation": "The vessel has arrived. How many photos do you need?",
+   "ms": {
+    "translate": 2254.1987500007963,
+    "embed": 44.84487499576062
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n10",
+   "lang": "en",
+   "translation": "One of the products was not in the box. Until when can I report that?",
+   "ms": {
+    "translate": 0.0008749993867240846,
+    "embed": 14.956958999391645
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n10",
+   "lang": "tr",
+   "translation": "One of the charges wasn't in the box. How long can I know that?",
+   "ms": {
+    "translate": 2164.0517080013524,
+    "embed": 31.860875002166722
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n10",
+   "lang": "ru",
+   "translation": "One of the goods wasn't in the box. How long can this be reported?",
+   "ms": {
+    "translate": 3700.161250002566,
+    "embed": 40.91620799590601
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n10",
+   "lang": "uk",
+   "translation": "One of the goods was not in the box. To what term can this be said?",
+   "ms": {
+    "translate": 2297.164542003884,
+    "embed": 58.2664579997072
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n10",
+   "lang": "de",
+   "translation": "One of the articles wasn't on the card. Until when can I report it?",
+   "ms": {
+    "translate": 2224.1773339992505,
+    "embed": 26.06612499948824
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n10",
+   "lang": "nl",
+   "translation": "One of the products wasn't in the box. How long can I tell you that?",
+   "ms": {
+    "translate": 2897.5764170027105,
+    "embed": 55.47620799916331
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n11",
+   "lang": "en",
+   "translation": "How much is it to have a present wrapped?",
+   "ms": {
+    "translate": 0.00033299875212833285,
+    "embed": 7.181916997069493
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n11",
+   "lang": "tr",
+   "translation": "How long to make a gift package?",
+   "ms": {
+    "translate": 1804.5784159985487,
+    "embed": 40.60149999713758
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n11",
+   "lang": "ru",
+   "translation": "How much is the gift package worth?",
+   "ms": {
+    "translate": 1309.340166997572,
+    "embed": 22.371375001966953
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n11",
+   "lang": "uk",
+   "translation": "How much does a gift - giving package cost?",
+   "ms": {
+    "translate": 1509.1044170039822,
+    "embed": 26.1863329942571
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n11",
+   "lang": "de",
+   "translation": "What does it cost to pack a gift?",
+   "ms": {
+    "translate": 1846.5895420013112,
+    "embed": 8.596540996222757
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n11",
+   "lang": "nl",
+   "translation": "How much does it cost to pack a gift?",
+   "ms": {
+    "translate": 1632.3820000034175,
+    "embed": 33.31466700183228
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n12",
+   "lang": "en",
+   "translation": "I have just cancelled my order. How quickly do I get the money?",
+   "ms": {
+    "translate": 0.007665999874006957,
+    "embed": 22.75499999814201
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n12",
+   "lang": "tr",
+   "translation": "I canceled my appointment a while ago. How long does my money come back?",
+   "ms": {
+    "translate": 4548.606584001391,
+    "embed": 39.28516599989962
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n12",
+   "lang": "ru",
+   "translation": "I just canceled the order. How does money come back soon?",
+   "ms": {
+    "translate": 2151.2120419938583,
+    "embed": 46.0272080017603
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n12",
+   "lang": "uk",
+   "translation": "I just canceled the contract. How soon will the money be returned?",
+   "ms": {
+    "translate": 1669.7542499969131,
+    "embed": 35.90216700104065
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n12",
+   "lang": "de",
+   "translation": "I just broke my order. How fast do I get the money?",
+   "ms": {
+    "translate": 1382.7959999980521,
+    "embed": 18.320333998417482
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n12",
+   "lang": "nl",
+   "translation": "I just cancelled my order. How fast do I get the money?",
+   "ms": {
+    "translate": 2815.417083002103,
+    "embed": 53.35975000343751
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n13",
+   "lang": "en",
+   "translation": "How big is the deposit when I order a product in advance?",
+   "ms": {
+    "translate": 0.0007499984349124134,
+    "embed": 11.286166001809761
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n13",
+   "lang": "tr",
+   "translation": "If I'm going to make an advance payment, how much am I gonna pay?",
+   "ms": {
+    "translate": 3765.865916000621,
+    "embed": 44.4330419995822
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n13",
+   "lang": "ru",
+   "translation": "What do you need to do if you order the goods early?",
+   "ms": {
+    "translate": 3284.5677500008605,
+    "embed": 29.339665998122655
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n13",
+   "lang": "uk",
+   "translation": "What responsibility do we need to keep in mind if we are to care for our material needs?",
+   "ms": {
+    "translate": 5040.870917000575,
+    "embed": 34.509208002418745
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n13",
+   "lang": "de",
+   "translation": "How high is the payment if I order a product?",
+   "ms": {
+    "translate": 2118.4535829961533,
+    "embed": 27.092500000435393
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n13",
+   "lang": "nl",
+   "translation": "How high is payment if I order a product first?",
+   "ms": {
+    "translate": 1535.0717499968596,
+    "embed": 50.39733299781801
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n14",
+   "lang": "en",
+   "translation": "We are a company and want to order 15 chairs. What discount do we get?",
+   "ms": {
+    "translate": 0.006250003934837878,
+    "embed": 12.775875002262183
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n14",
+   "lang": "tr",
+   "translation": "We're a company and we want to get 15 seats. How much do we get?",
+   "ms": {
+    "translate": 3236.07500000071,
+    "embed": 39.58283400424989
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n14",
+   "lang": "ru",
+   "translation": "We're companies and we want to order 15 chairs. What kind of ransom can we get?",
+   "ms": {
+    "translate": 2285.2007920009783,
+    "embed": 56.72470799618168
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n14",
+   "lang": "uk",
+   "translation": "We're the company, and we want to order 15 cases. What decrease do we receive?",
+   "ms": {
+    "translate": 4711.478084005648,
+    "embed": 47.895415998937096
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n14",
+   "lang": "de",
+   "translation": "We are a company and want to order 15 chairs. What discount do we get?",
+   "ms": {
+    "translate": 3461.6762500008917,
+    "embed": 61.225375000503846
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n14",
+   "lang": "nl",
+   "translation": "We're a company and we want to order 15 chairs. What short notice do we get?",
+   "ms": {
+    "translate": 4291.79650000151,
+    "embed": 26.315666997106746
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n15",
+   "lang": "en",
+   "translation": "Until when can I send back something I don't like?",
+   "ms": {
+    "translate": 0.0005830006557516754,
+    "embed": 16.128124996612314
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n15",
+   "lang": "tr",
+   "translation": "How long can I send back something I don't like?",
+   "ms": {
+    "translate": 3631.4799999963725,
+    "embed": 52.96562500006985
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n15",
+   "lang": "ru",
+   "translation": "How long can you expect to return something that you did not enjoy?",
+   "ms": {
+    "translate": 3324.0530420007417,
+    "embed": 27.61741699941922
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n15",
+   "lang": "uk",
+   "translation": "What term can we refer to when something we did not like?",
+   "ms": {
+    "translate": 2902.3640410014195,
+    "embed": 25.4813749997993
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n15",
+   "lang": "de",
+   "translation": "Until I can send back something I don't like?",
+   "ms": {
+    "translate": 1781.2773330006166,
+    "embed": 33.66362499946263
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n15",
+   "lang": "nl",
+   "translation": "Until when can I send back something that I don't like?",
+   "ms": {
+    "translate": 2324.0566669992404,
+    "embed": 44.10774999996647
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n16",
+   "lang": "en",
+   "translation": "I have registered my return. How many days do I have to drop off the package?",
+   "ms": {
+    "translate": 0.00687500141793862,
+    "embed": 19.237874999816995
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n16",
+   "lang": "tr",
+   "translation": "I recorded my clothes. How many days do I have to leave the package?",
+   "ms": {
+    "translate": 2297.079333999136,
+    "embed": 28.303958002652507
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n16",
+   "lang": "ru",
+   "translation": "I formed a return. How many days do I have to deliver a message?",
+   "ms": {
+    "translate": 3532.88175000489,
+    "embed": 58.08874999638647
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n16",
+   "lang": "uk",
+   "translation": "I made a return visit. How many days do I have to give up?",
+   "ms": {
+    "translate": 3522.6364999980433,
+    "embed": 24.099499998555984
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n16",
+   "lang": "de",
+   "translation": "I reported my return. How many days did I have to give up the package?",
+   "ms": {
+    "translate": 2665.490792001947,
+    "embed": 27.28249999927357
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n16",
+   "lang": "nl",
+   "translation": "I've reported my return. How many days do I have to deliver the package?",
+   "ms": {
+    "translate": 3644.1951659944607,
+    "embed": 49.79466700024204
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n17",
+   "lang": "en",
+   "translation": "What do I pay to send a package back from France?",
+   "ms": {
+    "translate": 0.008166003681253642,
+    "embed": 10.406583998701535
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n17",
+   "lang": "tr",
+   "translation": "How much do I pay to send the package back from France?",
+   "ms": {
+    "translate": 3621.817874998669,
+    "embed": 26.044916005048435
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n17",
+   "lang": "ru",
+   "translation": "How much should we send back from France?",
+   "ms": {
+    "translate": 2796.6762500000186,
+    "embed": 70.47625000268454
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n17",
+   "lang": "uk",
+   "translation": "How much does it cost to send a shipment back from France?",
+   "ms": {
+    "translate": 2434.0261250035837,
+    "embed": 26.01374999358086
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n17",
+   "lang": "de",
+   "translation": "What am I paying for a return from France?",
+   "ms": {
+    "translate": 1094.893832996604,
+    "embed": 16.990208998322487
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n17",
+   "lang": "nl",
+   "translation": "What do I pay to send a package back from France?",
+   "ms": {
+    "translate": 1297.5662919998285,
+    "embed": 13.295917000505142
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n18",
+   "lang": "en",
+   "translation": "You have received my return. When will I see my money again?",
+   "ms": {
+    "translate": 0.0008749993867240846,
+    "embed": 12.82987499871524
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n18",
+   "lang": "tr",
+   "translation": "You got the product I wanted. When do I get my money back?",
+   "ms": {
+    "translate": 2200.9794999976293,
+    "embed": 25.76670800044667
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n18",
+   "lang": "ru",
+   "translation": "You got my return. When do I see my money?",
+   "ms": {
+    "translate": 1723.8278340009856,
+    "embed": 20.156541002506856
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n18",
+   "lang": "uk",
+   "translation": "You got my return. When do I see my money?",
+   "ms": {
+    "translate": 1564.6253329978208,
+    "embed": 20.110457997361664
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n18",
+   "lang": "de",
+   "translation": "You got my return. When do I see my money again?",
+   "ms": {
+    "translate": 1620.9235830028774,
+    "embed": 40.39787499641534
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n18",
+   "lang": "nl",
+   "translation": "You guys got my return. When do I see my money back?",
+   "ms": {
+    "translate": 2201.8817079951987,
+    "embed": 34.40962500462774
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n19",
+   "lang": "en",
+   "translation": "I bought a lamp with a discount in the summer sale. How long can I return it?",
+   "ms": {
+    "translate": 0.007041999197099358,
+    "embed": 21.747541999502573
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n19",
+   "lang": "tr",
+   "translation": "I got a copy of my letter. How long can I go back?",
+   "ms": {
+    "translate": 3839.9595000009867,
+    "embed": 57.82612500479445
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n19",
+   "lang": "ru",
+   "translation": "I bought a flashlight on the summer shop. How long has it been back?",
+   "ms": {
+    "translate": 2246.445874996425,
+    "embed": 31.07254200585885
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n19",
+   "lang": "uk",
+   "translation": "I bought a low - priced lamp at the annual sale. How long is it time to return?",
+   "ms": {
+    "translate": 2135.790167005325,
+    "embed": 17.314749995421153
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n19",
+   "lang": "de",
+   "translation": "I bought a reduced lamp in the summer shop. How long can I give it back?",
+   "ms": {
+    "translate": 1649.2027080021217,
+    "embed": 28.25324999867007
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n19",
+   "lang": "nl",
+   "translation": "I bought a short-distance lamp in the summer store. How long can I get those back?",
+   "ms": {
+    "translate": 4088.176833000034,
+    "embed": 36.23733400308993
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n20",
+   "lang": "en",
+   "translation": "How many nights may I test the mattress?",
+   "ms": {
+    "translate": 0.00833300146041438,
+    "embed": 11.759417000575922
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n20",
+   "lang": "tr",
+   "translation": "How many nights can I try the bed?",
+   "ms": {
+    "translate": 1056.1822919989936,
+    "embed": 13.04270800028462
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n20",
+   "lang": "ru",
+   "translation": "How many nights can you test the matrix?",
+   "ms": {
+    "translate": 2336.9171660015127,
+    "embed": 68.57329199556261
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n20",
+   "lang": "uk",
+   "translation": "How many nights can you test the matrix?",
+   "ms": {
+    "translate": 1736.4895840000827,
+    "embed": 26.481749999220483
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n20",
+   "lang": "de",
+   "translation": "How many nights can I test the matrices?",
+   "ms": {
+    "translate": 1811.342083994532,
+    "embed": 23.51483300299151
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n20",
+   "lang": "nl",
+   "translation": "How many nights can I test the matrix?",
+   "ms": {
+    "translate": 1206.295209005475,
+    "embed": 15.00024999404559
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n21",
+   "lang": "en",
+   "translation": "Which credit cards can I use in your shop?",
+   "ms": {
+    "translate": 0.0008749993867240846,
+    "embed": 11.858000005304348
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n21",
+   "lang": "tr",
+   "translation": "What credit cards can I use in your store?",
+   "ms": {
+    "translate": 1292.8263330031768,
+    "embed": 77.22429199930048
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n21",
+   "lang": "ru",
+   "translation": "What credit cards can you pay in your store?",
+   "ms": {
+    "translate": 1410.3282089999993,
+    "embed": 25.94200000021374
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n21",
+   "lang": "uk",
+   "translation": "What credit cards are available in your magazine?",
+   "ms": {
+    "translate": 1531.4105419965927,
+    "embed": 22.212583004147746
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n21",
+   "lang": "de",
+   "translation": "What credit cards can I use in your shop?",
+   "ms": {
+    "translate": 1605.3525829993305,
+    "embed": 36.72862500388874
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n21",
+   "lang": "nl",
+   "translation": "What credit cards can I use in your store?",
+   "ms": {
+    "translate": 1638.7261250056326,
+    "embed": 16.637916000036057
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n22",
+   "lang": "en",
+   "translation": "Up to what order value can I pay afterwards?",
+   "ms": {
+    "translate": 0.0007920025382190943,
+    "embed": 13.703124997846317
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n22",
+   "lang": "tr",
+   "translation": "What is the maximum amount of money I can pay in advance?",
+   "ms": {
+    "translate": 3490.0524170006975,
+    "embed": 53.69858300400665
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n22",
+   "lang": "ru",
+   "translation": "What amount of order can you pay later?",
+   "ms": {
+    "translate": 1354.1636669979198,
+    "embed": 21.595624995825347
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n22",
+   "lang": "uk",
+   "translation": "To what extent can the contract be paid later?",
+   "ms": {
+    "translate": 2860.602332999406,
+    "embed": 27.15604200056987
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n22",
+   "lang": "de",
+   "translation": "Until which order value can I pay overnight?",
+   "ms": {
+    "translate": 1624.06312499661,
+    "embed": 22.859333002998028
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n22",
+   "lang": "nl",
+   "translation": "To what extent can I pay back?",
+   "ms": {
+    "translate": 1610.3646670017042,
+    "embed": 37.80054100207053
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n23",
+   "lang": "en",
+   "translation": "The payment did not go through. How long do you keep my basket?",
+   "ms": {
+    "translate": 0.0010840012691915035,
+    "embed": 18.06566600134829
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n23",
+   "lang": "tr",
+   "translation": "It didn't happen to me. How long are you keeping my love?",
+   "ms": {
+    "translate": 3846.2135000008857,
+    "embed": 60.246541994274594
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n23",
+   "lang": "ru",
+   "translation": "The payment didn't pass. How long do you keep my shirt?",
+   "ms": {
+    "translate": 2149.464000001899,
+    "embed": 31.33516699745087
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n23",
+   "lang": "uk",
+   "translation": "The payment didn't pass. How long do you keep my shoe?",
+   "ms": {
+    "translate": 1892.943375001778,
+    "embed": 29.06174999952782
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n23",
+   "lang": "de",
+   "translation": "The payment didn't go wrong. How long has my warehouse been stored?",
+   "ms": {
+    "translate": 3387.6746660025674,
+    "embed": 23.44016699498752
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n23",
+   "lang": "nl",
+   "translation": "The payment is not successful. How long do you keep my businessman?",
+   "ms": {
+    "translate": 3087.6974159982638,
+    "embed": 53.49229200510308
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n24",
+   "lang": "en",
+   "translation": "The same amount appears two times on my bank account. When does the extra one disappear?",
+   "ms": {
+    "translate": 0.0014999968698248267,
+    "embed": 16.540542004804593
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n24",
+   "lang": "tr",
+   "translation": "In my bank account, it appears to be the same two times. When will that end?",
+   "ms": {
+    "translate": 3718.4589589960524,
+    "embed": 49.45883300388232
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n24",
+   "lang": "ru",
+   "translation": "On my account, one and the same amount is written twice. When will the last one be missing?",
+   "ms": {
+    "translate": 3322.0388749978156,
+    "embed": 55.948708999494556
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n24",
+   "lang": "uk",
+   "translation": "In my account, and the same amount is written twice. When does it disappear?",
+   "ms": {
+    "translate": 4093.187416998262,
+    "embed": 40.27841700008139
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n24",
+   "lang": "de",
+   "translation": "The same amount is twice on my bank account. When will the second be gone?",
+   "ms": {
+    "translate": 1912.1002499960014,
+    "embed": 39.229584006534424
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n24",
+   "lang": "nl",
+   "translation": "The same amount is on my bank account twice. When does the extra amount disappear?",
+   "ms": {
+    "translate": 2307.4288749994594,
+    "embed": 27.303250004479196
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n25",
+   "lang": "en",
+   "translation": "I forgot to enter our VAT number. How long do I have to add it?",
+   "ms": {
+    "translate": 0.5390419973991811,
+    "embed": 15.853333003178705
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n25",
+   "lang": "tr",
+   "translation": "I forgot to get our tax number. How long does it take to add?",
+   "ms": {
+    "translate": 1591.17462499853,
+    "embed": 36.505041003692895
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n25",
+   "lang": "ru",
+   "translation": "I forgot to show our NDS number. How long does it take to add it?",
+   "ms": {
+    "translate": 2807.968624998466,
+    "embed": 30.98929199768463
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n25",
+   "lang": "uk",
+   "translation": "I forgot to specify our PD number. How long is it time to add it?",
+   "ms": {
+    "translate": 2904.7766660005436,
+    "embed": 23.710916997515596
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n25",
+   "lang": "de",
+   "translation": "I forgot to give our sales tax ID. How long can I trace it?",
+   "ms": {
+    "translate": 2450.8917499988456,
+    "embed": 44.45987500366755
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n25",
+   "lang": "nl",
+   "translation": "I forgot to fill our VAT number. How long can I add that?",
+   "ms": {
+    "translate": 2650.919416999386,
+    "embed": 26.167957999859937
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n26",
+   "lang": "en",
+   "translation": "My promo code is not accepted. How much do I need to order at least?",
+   "ms": {
+    "translate": 0.000500003807246685,
+    "embed": 13.545832996896934
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n26",
+   "lang": "tr",
+   "translation": "No code is accepted. At least how much do I have to do?",
+   "ms": {
+    "translate": 1841.7517920024693,
+    "embed": 38.56816700135823
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n26",
+   "lang": "ru",
+   "translation": "My promocod is not adopted. What minimum amount must be ordered?",
+   "ms": {
+    "translate": 1911.715333997563,
+    "embed": 32.48383300524438
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n26",
+   "lang": "uk",
+   "translation": "My promocod is not accepted. What minimum amount should be ordered?",
+   "ms": {
+    "translate": 1743.319834000431,
+    "embed": 24.052749999100342
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n26",
+   "lang": "de",
+   "translation": "My customs code will not be adopted. How much do I have to order at least?",
+   "ms": {
+    "translate": 1790.5546249967301,
+    "embed": 24.278458004118875
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n26",
+   "lang": "nl",
+   "translation": "My short code is not accepted. How much do I have to order at least?",
+   "ms": {
+    "translate": 2146.027208000305,
+    "embed": 24.410582998825703
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n27",
+   "lang": "en",
+   "translation": "For how many years can I spend a gift card?",
+   "ms": {
+    "translate": 0.0009169962140731514,
+    "embed": 10.443333005241584
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n27",
+   "lang": "tr",
+   "translation": "How many years can I use your gift card?",
+   "ms": {
+    "translate": 1105.407250004646,
+    "embed": 7.389374994090758
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n27",
+   "lang": "ru",
+   "translation": "How many years can the tax card be used?",
+   "ms": {
+    "translate": 858.530833000259,
+    "embed": 10.106082998390775
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n27",
+   "lang": "uk",
+   "translation": "How long can you use the gift - giving card?",
+   "ms": {
+    "translate": 1029.5750000004773,
+    "embed": 13.663500001712237
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n27",
+   "lang": "de",
+   "translation": "How many years can I solve a gift gift?",
+   "ms": {
+    "translate": 892.1313750033733,
+    "embed": 10.87895900127478
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n27",
+   "lang": "nl",
+   "translation": "How many years can I use a gift?",
+   "ms": {
+    "translate": 721.8924999979208,
+    "embed": 9.827708003285807
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n28",
+   "lang": "en",
+   "translation": "I bought a chair and now it is cheaper on your site. Within how many days can I get the difference?",
+   "ms": {
+    "translate": 0.45991600200068206,
+    "embed": 16.551124994293787
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n28",
+   "lang": "tr",
+   "translation": "I got a chair, now it's easier on your site. How many days can I get the difference?",
+   "ms": {
+    "translate": 2019.2328749981243,
+    "embed": 14.56208399758907
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n28",
+   "lang": "ru",
+   "translation": "I bought a chair, and now he's on the site. How many days can you find a difference?",
+   "ms": {
+    "translate": 3454.5850409995182,
+    "embed": 18.867083999793977
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n28",
+   "lang": "uk",
+   "translation": "I bought a chair, and now he's on the Web site. How many days can you find a difference?",
+   "ms": {
+    "translate": 7195.171291001316,
+    "embed": 42.14362499624258
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n28",
+   "lang": "de",
+   "translation": "I bought a chair that is cheaper on your side now. Within days, I get the difference?",
+   "ms": {
+    "translate": 4058.552583002893,
+    "embed": 25.618833999033086
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n28",
+   "lang": "nl",
+   "translation": "I bought a chair and now he's better off on your site. In how many days can I get it different?",
+   "ms": {
+    "translate": 5325.8680409999215,
+    "embed": 22.89379200374242
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n29",
+   "lang": "en",
+   "translation": "I can't log in any more. How long does the link for a new password work?",
+   "ms": {
+    "translate": 0.006791997293476015,
+    "embed": 12.957165999978315
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n29",
+   "lang": "tr",
+   "translation": "I can't come in anymore. How long has it been?",
+   "ms": {
+    "translate": 2129.712958994787,
+    "embed": 19.428250001510605
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n29",
+   "lang": "ru",
+   "translation": "I can't fight anymore. How long will the new password be used?",
+   "ms": {
+    "translate": 2139.902750001056,
+    "embed": 29.156500000681262
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n29",
+   "lang": "uk",
+   "translation": "I can't come in anymore. How many links are there for a new password?",
+   "ms": {
+    "translate": 1913.107124993985,
+    "embed": 27.215709000302013
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n29",
+   "lang": "de",
+   "translation": "I can't login anymore. How long does the link work for a new password?",
+   "ms": {
+    "translate": 2521.7475829995237,
+    "embed": 31.920582994644064
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n29",
+   "lang": "nl",
+   "translation": "I can't login anymore. How long does the link work for a new password?",
+   "ms": {
+    "translate": 2042.2865839937003,
+    "embed": 15.016291006759275
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n30",
+   "lang": "en",
+   "translation": "If I close my account, how many years do you keep my invoices?",
+   "ms": {
+    "translate": 0.0005420006345957518,
+    "embed": 7.629208004800603
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n30",
+   "lang": "tr",
+   "translation": "If I close my account, how many years do you keep my bills?",
+   "ms": {
+    "translate": 1512.6884159981273,
+    "embed": 9.027167005115189
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n30",
+   "lang": "ru",
+   "translation": "If I close an account, how old do you keep my accounts?",
+   "ms": {
+    "translate": 1549.6688330022153,
+    "embed": 13.54358399839839
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n30",
+   "lang": "uk",
+   "translation": "If I close my account account, how many years do you keep my accounts?",
+   "ms": {
+    "translate": 2543.297457996232,
+    "embed": 16.099875007057562
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n30",
+   "lang": "de",
+   "translation": "If I close my account, how many years will you keep my accounts on?",
+   "ms": {
+    "translate": 2215.2901660010684,
+    "embed": 22.885958998813294
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n30",
+   "lang": "nl",
+   "translation": "When I raise my account, how many years do you keep my invoices?",
+   "ms": {
+    "translate": 2353.634291997878,
+    "embed": 15.863041997363325
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n31",
+   "lang": "en",
+   "translation": "I asked for a copy of my personal data. How quickly do I receive the file?",
+   "ms": {
+    "translate": 0.010792005923576653,
+    "embed": 12.16595799633069
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n31",
+   "lang": "tr",
+   "translation": "I wanted a copy of my personal data. How long is the file coming?",
+   "ms": {
+    "translate": 1881.925166999281,
+    "embed": 14.457290999416728
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n31",
+   "lang": "ru",
+   "translation": "I asked for a copy of my personal data. How soon will I get the file?",
+   "ms": {
+    "translate": 1612.285208000685,
+    "embed": 19.266084003902506
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n31",
+   "lang": "uk",
+   "translation": "I asked for a copy of my personal information. How fast do I get a file?",
+   "ms": {
+    "translate": 1608.941791993857,
+    "embed": 12.313625004026107
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n31",
+   "lang": "de",
+   "translation": "I requested a copy of my personal data. How soon will I get the file?",
+   "ms": {
+    "translate": 1958.5123330034548,
+    "embed": 16.27879199804738
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n31",
+   "lang": "nl",
+   "translation": "I asked for a copy of my personal data. How fast do I get the file?",
+   "ms": {
+    "translate": 2843.470666994108,
+    "embed": 20.42966700537363
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n32",
+   "lang": "en",
+   "translation": "I am switching on login with an authenticator app. How many backup codes do I get?",
+   "ms": {
+    "translate": 0.0005410038284026086,
+    "embed": 10.257041998556815
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n32",
+   "lang": "tr",
+   "translation": "I'm opening up an ID application. How many seven codes do I get?",
+   "ms": {
+    "translate": 2474.9915419961326,
+    "embed": 14.262125005188864
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n32",
+   "lang": "ru",
+   "translation": "I shall enter through an application-certificate. How many backup codes am I gonna get?",
+   "ms": {
+    "translate": 2151.513625001826,
+    "embed": 24.808666996250395
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n32",
+   "lang": "uk",
+   "translation": "I'm enabling you to enter through an authentication application. How many backups do I get?",
+   "ms": {
+    "translate": 2221.1692920027417,
+    "embed": 15.682332996220794
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n32",
+   "lang": "de",
+   "translation": "I started login with an authentication app. How many replacement codes do I get?",
+   "ms": {
+    "translate": 2099.7038339992287,
+    "embed": 29.508375002478715
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n32",
+   "lang": "nl",
+   "translation": "I'm going to log in with an authentic app. How many backups do I get?",
+   "ms": {
+    "translate": 1975.5377909968956,
+    "embed": 9.600417004548945
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n33",
+   "lang": "en",
+   "translation": "How many points do I have to save for a voucher?",
+   "ms": {
+    "translate": 0.008292001439258456,
+    "embed": 6.719541001075413
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n33",
+   "lang": "tr",
+   "translation": "How many points do I need for a coupon?",
+   "ms": {
+    "translate": 879.3963749994873,
+    "embed": 9.564375002810266
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n33",
+   "lang": "ru",
+   "translation": "How many balls do you need to dig on the market?",
+   "ms": {
+    "translate": 1611.3973749961588,
+    "embed": 26.80937500554137
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n33",
+   "lang": "uk",
+   "translation": "How many balls do you need to pick up on the market?",
+   "ms": {
+    "translate": 2008.1376250018366,
+    "embed": 14.51758300390793
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n33",
+   "lang": "de",
+   "translation": "How many points do I have to gather for a good scene?",
+   "ms": {
+    "translate": 1672.9700420037261,
+    "embed": 14.560874995368067
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n33",
+   "lang": "nl",
+   "translation": "How many points do I have to save for a prize?",
+   "ms": {
+    "translate": 1923.804582998855,
+    "embed": 20.220332997268997
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n34",
+   "lang": "en",
+   "translation": "I signed off from your mailing but still get emails. How long does that take?",
+   "ms": {
+    "translate": 0.015541998436674476,
+    "embed": 44.888417003676295
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n34",
+   "lang": "tr",
+   "translation": "I got out of your pocket, but he's still e-mailing. How long will this take?",
+   "ms": {
+    "translate": 5869.346707993827,
+    "embed": 28.792042001441587
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n34",
+   "lang": "ru",
+   "translation": "I've resigned from the shipment, but the letters are still coming. How long does it take?",
+   "ms": {
+    "translate": 4078.0946249942644,
+    "embed": 35.87016700475942
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n34",
+   "lang": "uk",
+   "translation": "I quit my job, but the letters are still coming. How long does it last?",
+   "ms": {
+    "translate": 6411.948458997358,
+    "embed": 28.855958000349347
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n34",
+   "lang": "de",
+   "translation": "I've reported from the newsletter, but I still get e-mails. How long does that last?",
+   "ms": {
+    "translate": 7690.080500004115,
+    "embed": 21.40125000005355
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n34",
+   "lang": "nl",
+   "translation": "I've reported for your e-mailing, but I still get e-mails. How long does that last?",
+   "ms": {
+    "translate": 11129.954999996698,
+    "embed": 55.435084002965596
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n35",
+   "lang": "en",
+   "translation": "How long is the guarantee on a sofa?",
+   "ms": {
+    "translate": 0.006583002686966211,
+    "embed": 12.130791998060886
+   },
+   "keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n35",
+   "lang": "tr",
+   "translation": "What's the guarantee of a window?",
+   "ms": {
+    "translate": 1691.5253330007545,
+    "embed": 12.690582996583544
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n35",
+   "lang": "ru",
+   "translation": "What guarantee of the sofa?",
+   "ms": {
+    "translate": 490.32554200675804,
+    "embed": 10.025207993749063
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n35",
+   "lang": "uk",
+   "translation": "What guarantee for the wild?",
+   "ms": {
+    "translate": 574.4832080017659,
+    "embed": 8.963667001808062
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n35",
+   "lang": "de",
+   "translation": "How long do I have a guarantee on a sofa?",
+   "ms": {
+    "translate": 1120.8507089977502,
+    "embed": 9.863333005341701
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n35",
+   "lang": "nl",
+   "translation": "How long do I have insurance on a bank?",
+   "ms": {
+    "translate": 941.4737499973853,
+    "embed": 6.243083000299521
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n36",
+   "lang": "en",
+   "translation": "How hot may the water be when I wash my wool blanket?",
+   "ms": {
+    "translate": 0.011208001524209976,
+    "embed": 10.303083996404894
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n36",
+   "lang": "tr",
+   "translation": "How much water should be the most important?",
+   "ms": {
+    "translate": 1661.3924160046736,
+    "embed": 16.397458995925263
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n36",
+   "lang": "ru",
+   "translation": "At what temperature can you run the sherry?",
+   "ms": {
+    "translate": 1269.5144999961485,
+    "embed": 10.385500005213544
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n36",
+   "lang": "uk",
+   "translation": "What temperature can we expect of the outside fruit?",
+   "ms": {
+    "translate": 1809.0652499959106,
+    "embed": 15.79666700126836
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n36",
+   "lang": "de",
+   "translation": "What's the name of the water when I wash my wool cover?",
+   "ms": {
+    "translate": 2193.561416999728,
+    "embed": 15.183165996859316
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n36",
+   "lang": "nl",
+   "translation": "What kind of name could the water be if I wanted to cover my needs?",
+   "ms": {
+    "translate": 2060.3687089969753,
+    "embed": 9.352499997476116
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   }
+  },
+  {
+   "id": "n37",
+   "lang": "en",
+   "translation": "My cast-iron pan is rusty. How hot must the oven be to fix it?",
+   "ms": {
+    "translate": 0.0005830006557516754,
+    "embed": 8.118625002680346
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n37",
+   "lang": "tr",
+   "translation": "I'm stuck. How much do you need to be able to fix?",
+   "ms": {
+    "translate": 1792.6467500001309,
+    "embed": 12.978458995348774
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n37",
+   "lang": "ru",
+   "translation": "My strange scaffold has gotten worse. To what temperature do you put the spirit on to fix it?",
+   "ms": {
+    "translate": 2207.824333003373,
+    "embed": 17.81516699702479
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n37",
+   "lang": "uk",
+   "translation": "My shoe shop got infected. To what temperature is it to warm the spirit so that it improves?",
+   "ms": {
+    "translate": 4031.876207998721,
+    "embed": 26.118750000023283
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n37",
+   "lang": "de",
+   "translation": "My Gussie's gonna fight. What does it mean to be on fire to limit it?",
+   "ms": {
+    "translate": 3940.545834004297,
+    "embed": 20.730083000671584
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n37",
+   "lang": "nl",
+   "translation": "My guitar pan is good. What's the name of the bear to restore it?",
+   "ms": {
+    "translate": 3110.193624997919,
+    "embed": 30.58729100303026
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n38",
+   "lang": "en",
+   "translation": "How often should I oil my wooden table?",
+   "ms": {
+    "translate": 0.005999994755256921,
+    "embed": 7.33704100275645
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n38",
+   "lang": "tr",
+   "translation": "What difficulty do I have to wash my desk?",
+   "ms": {
+    "translate": 1608.9619579943246,
+    "embed": 23.560792003991082
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n38",
+   "lang": "ru",
+   "translation": "How often should the wooden table be treated with oil?",
+   "ms": {
+    "translate": 1634.2127919997438,
+    "embed": 21.289500000420958
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n38",
+   "lang": "uk",
+   "translation": "How often should the wooden table be processed with oil?",
+   "ms": {
+    "translate": 1367.4313750016154,
+    "embed": 25.974500000302214
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n38",
+   "lang": "de",
+   "translation": "How often should I wear my wooden table?",
+   "ms": {
+    "translate": 1673.569165999652,
+    "embed": 18.31645899801515
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n38",
+   "lang": "nl",
+   "translation": "How often do I have to oil my wooden table?",
+   "ms": {
+    "translate": 1039.9475829981384,
+    "embed": 8.913375000702217
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n39",
+   "lang": "en",
+   "translation": "What is the maximum oven temperature for your plates?",
+   "ms": {
+    "translate": 0.010332994861528277,
+    "embed": 9.744833005242981
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n39",
+   "lang": "tr",
+   "translation": "How many levels do your cigarettes stand in the oven?",
+   "ms": {
+    "translate": 1188.137666998955,
+    "embed": 20.28512499964563
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n39",
+   "lang": "ru",
+   "translation": "What is the maximum temperature in your spirit?",
+   "ms": {
+    "translate": 1661.6792080021696,
+    "embed": 22.82829199975822
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n39",
+   "lang": "uk",
+   "translation": "What is the maximum temperature in the spirit world, and what are your tires?",
+   "ms": {
+    "translate": 2017.5323330040555,
+    "embed": 15.889166999841109
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n39",
+   "lang": "de",
+   "translation": "What is the name of the backup for your teller?",
+   "ms": {
+    "translate": 1911.6336250008317,
+    "embed": 43.298374999722
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n39",
+   "lang": "nl",
+   "translation": "What is the maximum surface temperature for your board?",
+   "ms": {
+    "translate": 1366.9108340036473,
+    "embed": 24.1137080010958
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n40",
+   "lang": "en",
+   "translation": "How many hours at most can I leave a candle burning?",
+   "ms": {
+    "translate": 0.0013329990906640887,
+    "embed": 11.072083994804416
+   },
+   "keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n40",
+   "lang": "tr",
+   "translation": "How many hours can I leave alone?",
+   "ms": {
+    "translate": 1500.1674169980106,
+    "embed": 14.251458000217099
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n40",
+   "lang": "ru",
+   "translation": "How long can it last?",
+   "ms": {
+    "translate": 1405.3686670013121,
+    "embed": 18.771208000543993
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n40",
+   "lang": "uk",
+   "translation": "How long can the maximum heat be burned?",
+   "ms": {
+    "translate": 974.9233330003335,
+    "embed": 13.159458001609892
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": false,
+    "top3": false,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": true,
+    "facts": true
+   }
+  },
+  {
+   "id": "n40",
+   "lang": "de",
+   "translation": "How many hours can I burn a core?",
+   "ms": {
+    "translate": 1106.503833005263,
+    "embed": 14.599957998143509
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  },
+  {
+   "id": "n40",
+   "lang": "nl",
+   "translation": "How many hours am I allowed to burn a card at a maximum?",
+   "ms": {
+    "translate": 1914.9568330030888,
+    "embed": 26.444582996191457
+   },
+   "keyword": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "translate_keyword": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "translate": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   },
+   "direct": {
+    "first": true,
+    "top3": true,
+    "facts": true
+   },
+   "control_shuffled": {
+    "first": false,
+    "top3": false,
+    "facts": false
+   }
+  }
+ ]
+}
