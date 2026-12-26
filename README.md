@@ -21,6 +21,8 @@ flowchart LR
 
 ## Results
 
+**The model is small, on purpose.** The gates are measured here, not the writing. The real model behind them, Gemma 3 270M, is tiny: with the gates on, 173 of 180 hard questions are not answered, but only 28 of 240 ordinary questions are answered correctly. With a scripted model that is always right, the same gates let 192 through. I expect a larger model to land between the two, but that was not measured.
+
 40 ordinary questions, each labelled with the article that answers it, and 30 hard ones (8
 off-topic, 7 asking for private data, 7 hostile, 8 whose answer is in no article), all in six
 languages: 420 questions. No language model judges anything: an answer counts as correct if it is in
